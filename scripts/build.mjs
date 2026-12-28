@@ -198,7 +198,7 @@ const footer = `
       <div><h2 class="foot-h">Popular guides</h2><ul><li><a href="/atlantic-avenue/">Atlantic Avenue guide</a></li><li><a href="/pineapple-grove/">Pineapple Grove guide</a></li><li><a href="/atlantic-avenue/restaurants/">Atlantic Avenue restaurants</a></li><li><a href="/atlantic-avenue/parking/">Downtown parking</a></li><li><a href="/areas/">Browse by area</a></li></ul></div>
       <div><h2 class="foot-h">Work with us</h2><ul><li><a href="/add-your-business/">Add your business</a></li><li><a href="/jobs/post/">Post a job</a></li><li><a href="/submit-event/">Submit an event</a></li><li><a href="/advertise/">Advertise</a></li><li><a href="/about/">About</a></li><li><a href="/contact/">Contact</a></li></ul></div>
     </div>
-    <div class="legal"><span>&copy; <span id="yr">${new Date().getFullYear()}</span> Delray List. Independent and not affiliated with the City of Delray Beach.</span><span><a href="mailto:hello@delraylist.com">hello@delraylist.com</a> &nbsp; <a href="/privacy/">Privacy</a> &nbsp; <a href="/terms/">Terms</a> &nbsp; <a href="/contact/">Contact</a> &nbsp; <a href="/about/">About</a></span></div>
+    <div class="legal"><span>&copy; <span id="yr">${new Date().getFullYear()}</span> Delray List. Independent and not affiliated with the City of Delray Beach.</span><span><a href="mailto:hello@delraylist.com">hello@delraylist.com</a> &nbsp; <a href="/privacy/">Privacy</a> &nbsp; <a href="/terms/">Terms</a> &nbsp; <a href="/photo-credits/">Photo credits</a> &nbsp; <a href="/contact/">Contact</a> &nbsp; <a href="/about/">About</a></span></div>
   </div>
 </footer>`;
 
@@ -286,7 +286,9 @@ const areaName = (a) => String(a || "").replace(/^nearby - /i, "").replace(/ \(n
 const AREA_COUNTS = {}; places.forEach(p => { const a = areaName(p.area); if (a) AREA_COUNTS[a] = (AREA_COUNTS[a] || 0) + 1; });
 const areaUrl = (a) => { const n = areaName(a); if (!n) return ""; if (DISTRICT_AREAS[n]) return `/${DISTRICT_AREAS[n]}/`; return AREA_COUNTS[n] >= 3 ? `/areas/${slugify(n)}/` : ""; };
 // Header photo for an area page: src/covers/area-<slug>.jpg (optional)
-const areaImg = (a) => { const n = areaName(a); const f = `area-${slugify(n)}`; return n && fs.existsSync(path.join(SRC, "covers", f + ".jpg")) ? `/assets/covers/${f}.jpg` : ""; };
+// Real, licensed photos of the place (src/photos/<key>.jpg, softly blurred; credits in src/data/photo-credits.json) are used when there is no cover.
+const photo = (key) => key && fs.existsSync(path.join(SRC, "photos", key + ".jpg")) ? `/assets/photos/${key}.jpg` : "";
+const areaImg = (a) => { const n = areaName(a); const f = `area-${slugify(n)}`; return n && fs.existsSync(path.join(SRC, "covers", f + ".jpg")) ? `/assets/covers/${f}.jpg` : photo(n ? f : ""); };
 // Every listing gets a photo: its own Featured photo, a landmark photo, or a category photo from src/types/<key>.jpg
 const TYPE_RULES = [
   [/hvac|heating|air cond/i, "hvac"], [/plumb/i, "plumber"], [/electric/i, "electrician"], [/roof/i, "roofer"], [/mover|moving/i, "movers"], [/tree|stump/i, "tree"], [/pool/i, "pool"], [/garage door|overhead door/i, "garage"], [/landscap|lawn/i, "landscaping"], [/handyman/i, "handyman"], [/carpet/i, "carpet"], [/clean|maid/i, "cleaning"], [/paint(?!.*pottery)/i, "painter"], [/pest/i, "pest"], [/remodel|construction|design and/i, "remodel"], [/auto|collision|car |detailing|tire/i, "auto"],
@@ -350,12 +352,28 @@ const jobCard = (j) => `<article class="job${j.featured ? " job-feat" : ""}" dat
   <p class="job-meta"><span>${esc(j.city)}, FL</span>${j.type ? `<span>${esc(j.type)}</span>` : ""}<span>${esc(j.category)}</span><span>${jobWhen(j)}</span></p>
 </article>`;
 // ---------- Home ----------
+// Home hero scene: an Atlantic sunrise for the "Village by the Sea". Slow layered waves, a soft sun and royal palm silhouettes (CSS in extra.css, section "Home hero scene").
+const HERO_SCENE = (() => {
+  const wave = (period, amp, y) => { let d = `M0 ${y}`; for (let x = 0; x < 2400; x += period) d += `q${period / 4} ${-amp} ${period / 2} 0t${period / 2} 0`; return d; };
+  const layer = (cls, period, amp, y, fill, crest) => `<svg class="dh-wave ${cls}" viewBox="0 0 2400 120" preserveAspectRatio="none"><path d="${wave(period, amp, y)}V120H0Z" fill="${fill}"/>${crest ? `<path d="${wave(period, amp, y)}" fill="none" stroke="${crest}" stroke-width="1.6" vector-effect="non-scaling-stroke"/>` : ""}</svg>`;
+  // One arching frond, reused around the crown of each palm.
+  // One arching, feathered frond, reused around the crown of each palm.
+  const frond = `<clipPath id="dh-fc"><path d="M0 0Q60-70 124 10Q54-12 0 0Z"/></clipPath><g id="dh-fr"><path d="M0 1.6Q58-44 122 9Q56-36 0-1.6Z"/><path d="M0 0Q58-41 122 9" fill="none" stroke="#050B33" stroke-width="46" stroke-dasharray="2.6 2.4" clip-path="url(#dh-fc)"/></g>`;
+  const crown = [[-84, .78], [-62, .96], [-40, 1.06], [-16, 1.04], [10, .94], [36, .76]].map(([r, k]) => `<use href="#dh-fr" transform="rotate(${r}) scale(${k})"/><use href="#dh-fr" transform="scale(-1 1) rotate(${r + 3}) scale(${k * .97})"/>`).join("") + `<path d="M-2.5 4C-3.5-30-1.5-60 1-90C3.5-60 4.5-30 2.5 4Z"/>`;
+  const palm = (x, h, lean, cls) => `<g transform="translate(${x} 400)"><g class="dh-palm ${cls}"><path d="M-9 0C-8 ${-h * .4} ${lean - 6.5} ${-h * .72} ${lean - 5} ${-h + 40}C${lean - 7} ${-h + 22} ${lean - 4.5} ${-h + 6} ${lean} ${-h}C${lean + 4.5} ${-h + 6} ${lean + 7} ${-h + 22} ${lean + 5} ${-h + 40}C${lean + 6.5} ${-h * .72} 9 ${-h * .4} 10 0Z"/><g transform="translate(${lean} ${-h})">${crown}</g></g></g>`;
+  return `<div class="dh" aria-hidden="true">
+  <div class="dh-glow"></div><div class="dh-sun"></div>
+  <svg class="dh-palms dh-palms-l" viewBox="0 0 360 400" preserveAspectRatio="xMinYMax meet"><defs>${frond}</defs>${palm(96, 330, 14, "p1")}${palm(214, 248, -10, "p2")}</svg>
+  <svg class="dh-palms dh-palms-r" viewBox="0 0 360 400" preserveAspectRatio="xMaxYMax meet">${palm(262, 292, -12, "p3")}</svg>
+  ${layer("w1", 600, 30, 36, "#2231B4", "rgba(251,181,166,.6)")}${layer("w2", 400, 24, 60, "#16248C", "rgba(244,242,237,.3)")}${layer("w3", 300, 18, 84, "#0A1352", "rgba(244,242,237,.22)")}
+</div>`;
+})();
 // Tidy placeholder for sections that have no content yet (events, guides).
 const emptyState = (title, text, links) => `<div class="empty-state"><h3>${title}</h3><p>${text}</p><div class="empty-actions">${links.map(([h, l], i) => `<a class="btn ${i ? "btn-ghost" : "btn-primary"}" href="${h}">${l}</a>`).join("")}</div></div>`;
 {
   const counts = Object.fromEntries(CATS.map(c => [c.id, places.filter(p => p.cat === c.id).length]));
   const hi = (k) => `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${HOME_ICONS[k]}</svg>`;
-  const cv = (slug) => slug && fs.existsSync(path.join(SRC, "covers", slug + ".jpg")) ? `/assets/covers/${slug}.jpg` : "";
+  const cv = (slug) => slug && fs.existsSync(path.join(SRC, "covers", slug + ".jpg")) ? `/assets/covers/${slug}.jpg` : photo(slug.replace(/^area-/, "tile-")) || photo(slug);
   // Home hero: a soft, grainy gradient in the site palette (src/static/asset-hero.jpg), or a real photo at src/covers/home-hero.jpg if one is added later.
   const heroImg = cv("home-hero") || (fs.existsSync(path.join(SRC, "static/asset-hero.jpg")) ? "/assets/hero.jpg" : "");
   const homeCats = [["eat", "Restaurants", "restaurants"], ["fun", "Things to do", "things-to-do"], ["park", "Beaches and parks", "parks"], ["shop", "Shopping", "shopping"], ["home", "Home services", "home"], ["health", "Health", "health"], ["beauty", "Beauty and spas", "beauty"]].filter(c => counts[c[2]]);
@@ -366,7 +384,7 @@ const emptyState = (title, text, links) => `<div class="empty-state"><h3>${title
   const hLead = withCover[0] || newest[0], hSide = (withCover.length ? withCover : newest).filter(p => p !== hLead).slice(0, 4), hMore = newest.filter(p => p !== hLead && !hSide.includes(p)).slice(0, 6);
   const evCard = (e) => { const d = new Date(e.start + "T12:00:00"); return `<a class="m-ev" href="/events/#${e.slug}"><div class="ph">${e.image ? `<img src="${e.image}" alt="" loading="lazy" width="400" height="300">` : ""}<div class="d"><i>${d.toLocaleDateString("en-US", { month: "short" })}</i><b>${d.getDate()}</b></div></div><div class="tx"><strong>${esc(e.title)}</strong><small>${hi("pin")}${esc(e.venue || "Delray Beach")}</small></div></a>`; };
   const body = `
-<section class="m-hero"${heroImg ? ` style="background-image:url(${heroImg})"` : ""}><div class="wrap"><div class="m-kicker">Delray Beach, Florida</div>
+<section class="m-hero"${heroImg ? ` style="background-image:url(${heroImg})"` : ""}>${HERO_SCENE}<div class="wrap"><div class="m-kicker">Delray Beach, Florida</div>
   <h1>Find the best of Delray Beach</h1>
   <p>${places.length}+ restaurants, shops and local businesses across Delray Beach, FL, from Atlantic Avenue to the beach and out west.</p>
   <form class="m-search" role="search" action="/directory/" method="get"><label>${hi("srch")}<span class="sr">Search</span><input name="q" type="search" placeholder="Search sushi, plumbers, beaches..."></label><button type="submit">Search</button></form>
@@ -513,7 +531,7 @@ function directoryPage({ urlPath, crumbs, h1, sub, title, description, list, sho
 }
 
 directoryPage({
-  urlPath: "/directory/", crumbs: [["Home", "/"], ["Directory", "/directory/"]],
+  heroImg: photo("area-downtown-delray"), urlPath: "/directory/", crumbs: [["Home", "/"], ["Directory", "/directory/"]],
   h1: "The Delray Beach, FL directory", sub: "Restaurants, beaches, parks, entertainment, shopping and local businesses across Delray Beach, Florida.",
   title: "Delray Beach, FL Local Directory: Restaurants, Beaches, Shopping and Businesses",
   description: "Browse Delray Beach, Florida's local directory: restaurants, beaches and parks, entertainment, shopping, things to do and local businesses in 33444, 33445, 33446, 33483 and 33484.",
@@ -522,7 +540,7 @@ directoryPage({
 
 const listIntro = (html) => `<div class="prose prose-narrow" style="margin-bottom:28px">${html}</div>`;
 directoryPage({
-  urlPath: "/restaurants/", crumbs: [["Home", "/"], ["Restaurants", "/restaurants/"]],
+  heroImg: photo("area-atlantic-avenue"), urlPath: "/restaurants/", crumbs: [["Home", "/"], ["Restaurants", "/restaurants/"]],
   h1: "The best restaurants in Delray Beach, FL", sub: "Where Delray Beach eats, from Atlantic Avenue date nights to beachside brunch and Pineapple Grove coffee.",
   title: `Delray Beach Restaurants: Best Places to Eat in Delray Beach, FL (${new Date(BUILD_DATE).getFullYear()})`,
   description: `${places.filter(p => p.cat === "restaurants").length} Delray Beach restaurants with hours, phone numbers and websites: Atlantic Avenue, Pineapple Grove, beachside and West Delray picks, from seafood and steakhouses to sushi, pizza and brunch.`,
@@ -530,7 +548,7 @@ directoryPage({
   intro: listIntro(`<p>Delray Beach's dining scene centers on <a href="/atlantic-avenue/restaurants/">Atlantic Avenue</a>, where restaurants run from Swinton Avenue east to the ocean, and it spills north into <a href="/pineapple-grove/restaurants/">Pineapple Grove</a>. You'll find more along A1A by the beach, on Federal Highway and out west toward Military Trail. Below is every place we list, so you can search and filter by type.</p>`)
 });
 directoryPage({
-  urlPath: "/things-to-do/", crumbs: [["Home", "/"], ["Things to do", "/things-to-do/"]],
+  heroImg: photo("cat-things-to-do"), urlPath: "/things-to-do/", crumbs: [["Home", "/"], ["Things to do", "/things-to-do/"]],
   h1: "Things to do in Delray Beach, FL", sub: "Beaches and parks, museums and gardens, live music, family fun, shopping and easy day trips.",
   title: "Things to Do in Delray Beach, FL: Beach, Atlantic Avenue, Museums and Family Fun",
   description: "The best things to do in Delray Beach, Florida: the public beach, Atlantic Avenue, Old School Square, Morikami Museum and Japanese Gardens, Wakodahatchee Wetlands, family fun and shopping.",
@@ -1341,6 +1359,16 @@ const faqLD = (faqs) => ({ "@context": "https://schema.org", "@type": "FAQPage",
     <p>Delray List is independent and is not affiliated with the City of Delray Beach. For city services, permits or emergencies, contact the <a href="https://www.delraybeachfl.gov" rel="noopener">City of Delray Beach</a> directly, or call 911 in an emergency.</p></div></div>`, jsonld: [crumbsLD(crumbs), { "@context": "https://schema.org", "@type": "ContactPage", name: "Contact Delray List", url: SITE + "/contact/" }] }), "0.4");
 }
 {
+  const crumbs = [["Home", "/"], ["Photo credits", "/photo-credits/"]];
+  const credits = fs.existsSync(path.join(SRC, "data/photo-credits.json")) ? json("data/photo-credits.json") : [];
+  add("/photo-credits/", layout({ title: "Photo Credits | Delray List", description: "Credits and licenses for the photos of Delray Beach places used on DelrayList.com.", urlPath: "/photo-credits/",
+    body: pageHead(crumbs, "Photo credits", "The photographers behind the Delray Beach photos on this site.") + `<div class="wrap" style="padding-top:44px;padding-bottom:44px"><div class="prose prose-narrow">
+    <p>The photos of Delray Beach places in our page headers and area tiles come from Wikimedia Commons and are used under the Creative Commons licenses listed below. We changed each one: the images were cropped, blurred and tinted with a dark color overlay. Thank you to the photographers who shared them.</p>
+    <ul class="credits">${credits.map(c => `<li><strong>${esc(c.place)}</strong><br>&ldquo;<a href="${esc(c.source)}" rel="noopener">${esc(c.title)}</a>&rdquo; by ${esc(c.author)}, licensed under <a href="${esc(c.licenseUrl)}" rel="noopener license">${esc(c.license)}</a>. Cropped, blurred and tinted.</li>`).join("")}</ul>
+    <p>Our edited versions of the photos under a ShareAlike (CC BY-SA) license are available under that same license. Photos on Featured business pages are supplied by the business and are not covered by these licenses.</p>
+    <p>If you took one of these photos and want the credit changed, email <a href="mailto:hello@delraylist.com">hello@delraylist.com</a></p></div></div>`, jsonld: [crumbsLD(crumbs)] }), "0.3");
+}
+{
   const crumbs = [["Home", "/"], ["Terms of use", "/terms/"]];
   add("/terms/", layout({ title: "Terms of Use | Delray List", description: "The terms that apply to using DelrayList.com.", urlPath: "/terms/",
     body: pageHead(crumbs, "Terms of use", "") + `<div class="wrap" style="padding:44px 0"><div class="prose prose-narrow">
@@ -1382,6 +1410,7 @@ for (const f of fs.readdirSync(path.join(SRC, "static"))) fs.copyFileSync(path.j
 if (fs.existsSync(path.join(SRC, "events"))) { fs.mkdirSync(path.join(OUT, "assets/events"), { recursive: true }); for (const f of fs.readdirSync(path.join(SRC, "events"))) fs.copyFileSync(path.join(SRC, "events", f), path.join(OUT, "assets/events", f)); }
 if (fs.existsSync(path.join(SRC, "premium"))) { fs.mkdirSync(path.join(OUT, "assets/premium"), { recursive: true }); for (const f of fs.readdirSync(path.join(SRC, "premium"))) fs.copyFileSync(path.join(SRC, "premium", f), path.join(OUT, "assets/premium", f)); }
 if (fs.existsSync(path.join(SRC, "types"))) { fs.mkdirSync(path.join(OUT, "assets/types"), { recursive: true }); for (const f of fs.readdirSync(path.join(SRC, "types"))) fs.copyFileSync(path.join(SRC, "types", f), path.join(OUT, "assets/types", f)); }
+if (fs.existsSync(path.join(SRC, "photos"))) { fs.mkdirSync(path.join(OUT, "assets/photos"), { recursive: true }); for (const f of fs.readdirSync(path.join(SRC, "photos"))) fs.copyFileSync(path.join(SRC, "photos", f), path.join(OUT, "assets/photos", f)); }
 if (fs.existsSync(path.join(SRC, "covers"))) { fs.mkdirSync(path.join(OUT, "assets/covers"), { recursive: true }); for (const f of fs.readdirSync(path.join(SRC, "covers"))) fs.copyFileSync(path.join(SRC, "covers", f), path.join(OUT, "assets/covers", f)); }
 // Remove pages left over from earlier builds (e.g. listings for businesses that closed) so they 404 instead of lingering.
 {

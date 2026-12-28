@@ -1,0 +1,65 @@
+[
+  {
+    "place": "Atlantic Avenue: the drawbridge over the Intracoastal Waterway",
+    "files": ["area-atlantic-avenue.jpg"],
+    "title": "Atlantic Avenue Bridge in Delray Beach FL opened (2018)",
+    "author": "Brother Ralphie",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Atlantic_Avenue_Bridge_in_Delray_Beach_FL_opened_(2018).jpg"
+  },
+  {
+    "place": "Downtown Delray Beach and Federal Highway from the air",
+    "files": ["area-downtown-delray.jpg", "area-federal-highway.jpg"],
+    "title": "Delray Beach, Florida",
+    "author": "Quintin Soloviev",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Delray_Beach,_Florida.jpg"
+  },
+  {
+    "place": "Beachside: the Intracoastal Waterway at Atlantic Avenue",
+    "files": ["area-beachside.jpg"],
+    "title": "View of the Gulf Stream Off Of Atlantic Avenue In Delray Beach",
+    "author": "Gatorfan252525",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:View_of_the_Gulf_Stream_Off_Of_Atlantic_Avenue_In_Delray_Beach.jpg"
+  },
+  {
+    "place": "Old School Square",
+    "files": ["cat-things-to-do.jpg"],
+    "title": "Delray Beach FL Delray Beach Schools01",
+    "author": "Ebyabe",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Delray_Beach_FL_Delray_Beach_Schools01.jpg"
+  },
+  {
+    "place": "Morikami Museum and Japanese Gardens: Roji-en gardens",
+    "files": ["tile-west-delray.jpg"],
+    "title": "Roji-en Gardens at Morikami Museum and Japanese Gardens",
+    "author": "Emilyenjoysbooks",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Roji-en_Gardens_at_Morikami_Museum_and_Japanese_Gardens.jpg"
+  },
+  {
+    "place": "Wakodahatchee Wetlands boardwalk",
+    "files": ["area-west-delray.jpg"],
+    "title": "Wakodahatchee Wetlands (Boardwalk) pic.aa09017 (Photography by David Adam Kess)",
+    "author": "David Adam Kess",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Wakodahatchee_Wetlands_(Boardwalk)_pic.aa09017_(Photography_by_David_Adam_Kess).jpg"
+  },
+  {
+    "place": "Congress Avenue: Tri-Rail at Delray Beach station",
+    "files": ["area-congress-ave.jpg"],
+    "title": "Tri-Rail at Delray Beach Station",
+    "author": "Cary Bass",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Tri-Rail_at_Delray_Beach_Station.jpg"
+  }
+]

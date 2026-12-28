@@ -24,7 +24,10 @@ The local guide to Delray Beach, Florida: restaurants, things to do, events, new
 4. Push. The sitemap, RSS feed, blog index and homepage update automatically.
 
 ## Design
-Palette: "Sweep". Deep indigo (#0C196B) as the dark base, coral (#F76F52) as the accent, warm sand (#F4F2ED) for light surfaces, with orchid (#B141D7) and cobalt (#3343E6) in the gradients. Serif "D" crest shield logo. The hero and header backgrounds are soft, grainy gradients made from the palette; `python3 tools/make-images.py` regenerates the hero, icons, share image and event fallback images.
+Palette: "Sweep". Deep indigo (#0C196B) as the dark base, coral (#F76F52) as the accent, warm sand (#F4F2ED) for light surfaces, with orchid (#B141D7) and cobalt (#3343E6) in the gradients. The logo is a pineapple whose leafy crown doubles as a rising sun, sitting on ocean waves (pineapples were Delray's main early crop and gave Pineapple Grove its name; the city is the "Village by the Sea"). `python3 tools/make-logo.py` rebuilds the logo symbol, favicon, app icons and share image; `python3 tools/make-images.py` regenerates the gradient hero and event fallback images. The homepage hero has an animated sunrise scene (waves, sun, royal palms) built in `scripts/build.mjs` (`HERO_SCENE`) with CSS at the end of `src/assets/extra.css`.
+
+## Photos of real places
+Area tiles and page headers use softly blurred photos from `src/photos/` (built from Wikimedia Commons originals in `tools/photo-src/` by `python3 tools/make-photos.py`). Only public domain or Creative Commons (CC0, CC BY, CC BY-SA) images are used, and every one must be listed in `src/data/photo-credits.json`, which feeds the `/photo-credits/` page. File names: `area-<area-slug>.jpg` for an area tile and header, `tile-<area-slug>.jpg` to use a different photo on the homepage tile, `cat-<page>.jpg` for a category header. Places without a licensed photo keep the palette gradient.
 
 ## SEO built in
 Pre-rendered HTML, unique titles and descriptions, canonical URLs, Open Graph and Twitter cards, JSON-LD (Organization, WebSite, BreadcrumbList, NewsArticle, FAQPage, ItemList, Event and LocalBusiness types), XML sitemap, robots.txt and RSS feed.

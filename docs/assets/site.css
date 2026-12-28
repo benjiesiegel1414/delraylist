@@ -981,5 +981,43 @@ button[disabled]{opacity:.6;cursor:progress}
 .hoods li a{padding:0;border:0}
 @media (max-width:640px){.head-stats{flex-wrap:wrap;row-gap:6px}}
 
+/* ---------- Logo: pineapple sunrise mark (coral crown, light fruit and waves) ---------- */
+.logo-tile{--logo-crown:#F76F52;background:linear-gradient(150deg,#0F1F80,#0A1352);box-shadow:inset 0 1px 0 rgba(255,255,255,.16),0 6px 14px -8px rgba(6,13,57,.7)}
+.logo-tile svg{transform:none;width:38px;height:38px}
+.logo-tile-light{background:rgba(255,255,255,.08);box-shadow:inset 0 0 0 1px rgba(255,255,255,.18)}
+.ad-ico{width:36px;height:36px}
+.credits{padding-left:20px}.credits li{margin:0 0 16px}
+
+/* ---------- Photos of real places: already softly blurred in the file, so no extra CSS blur ---------- */
+.page-head .ph-bg{filter:saturate(1.05);inset:0;transform:none}
+.page-head.has-img:before{background:linear-gradient(90deg,rgba(6,13,57,.9) 0%,rgba(8,16,70,.74) 46%,rgba(10,19,82,.42) 100%),linear-gradient(180deg,rgba(6,13,57,.1),rgba(6,13,57,.5))}
+@media (max-width:820px){.page-head.has-img:before{background:linear-gradient(180deg,rgba(6,13,57,.74),rgba(6,13,57,.9))}}
+.m-ar:before{background:linear-gradient(180deg,rgba(10,19,82,.2) 0%,rgba(8,16,70,.5) 40%,rgba(6,13,57,.93) 74%,rgba(6,13,57,.96) 100%)}
+.area-tile:before{background:linear-gradient(180deg,rgba(10,19,82,.2) 0%,rgba(8,16,70,.5) 36%,rgba(6,13,57,.93) 70%,rgba(6,13,57,.96) 100%)}
+
+/* ---------- Home hero scene: Atlantic sunrise (waves, sun, royal palms) ---------- */
+.m-hero .m-chips a:not(.hot){background:rgba(6,13,57,.5)}
+.m-hero{overflow:hidden;padding-bottom:132px}
+.dh{position:absolute;inset:0;overflow:hidden;pointer-events:none}
+.dh-glow{position:absolute;right:-6%;bottom:-260px;width:820px;height:620px;border-radius:50%;background:radial-gradient(closest-side,rgba(247,111,82,.6),rgba(247,111,82,.22) 55%,rgba(247,111,82,0));animation:dhGlow 18s ease-in-out infinite alternate;will-change:opacity}
+.dh-sun{position:absolute;right:calc(14% + 60px);bottom:22px;width:132px;height:132px;border-radius:50%;background:linear-gradient(180deg,#FFD9B8 0%,#FBA584 42%,#F76F52 100%);box-shadow:0 0 60px 18px rgba(247,111,82,.35);animation:dhSun 40s ease-in-out infinite alternate;will-change:transform}
+.dh-palms{position:absolute;bottom:34px;height:min(400px,82%);width:360px;fill:#050B33;opacity:.9}
+.dh-palms-l{left:1.5%}.dh-palms-r{right:1.5%}
+.dh-palm{transform-box:fill-box;transform-origin:50% 100%;animation:dhSway 14s ease-in-out infinite alternate;will-change:transform}
+.dh-palm.p2{animation-duration:17s;animation-delay:-6s}.dh-palm.p3{animation-duration:20s;animation-delay:-11s}
+.dh-wave{position:absolute;left:0;bottom:0;width:200%;max-width:none;height:112px;will-change:transform}
+.dh-wave.w1{animation:dhDrift 40s linear infinite}
+.dh-wave.w2{animation:dhDrift 30s linear infinite reverse}
+.dh-wave.w3{animation:dhDrift 22s linear infinite}
+@keyframes dhDrift{to{transform:translate3d(-50%,0,0)}}
+@keyframes dhSway{from{transform:rotate(-1.1deg)}to{transform:rotate(1.3deg)}}
+@keyframes dhGlow{from{opacity:.7}to{opacity:1}}
+@keyframes dhSun{from{transform:translate3d(0,26px,0)}to{transform:translate3d(0,0,0)}}
+@media (max-width:1100px){.dh-palms{width:270px;height:min(300px,70%)}.dh-palms-l{left:-2%}.dh-palms-r{right:-3%}.dh-sun{right:20%}}
+@media (max-width:820px){.m-hero{padding-bottom:84px}.dh-wave{height:66px;width:420%}.dh-wave.w1{animation-duration:52s}.dh-wave.w2{animation-duration:40s}.dh-wave.w3{animation-duration:30s}
+ .dh-palms{bottom:18px;width:150px;height:170px;opacity:.8}.dh-palms-l{left:-4%}.dh-palms-r{right:-6%}.dh-sun{width:74px;height:74px;bottom:14px;right:24%}.dh-glow{width:460px;height:380px;bottom:-170px;right:-20%}}
+@media (prefers-reduced-motion:reduce){.dh-glow,.dh-sun,.dh-palm,.dh-wave{animation:none!important}}
+@media (max-width:820px){.m-ar:before,.area-tile:before{background:linear-gradient(180deg,rgba(8,16,70,.45) 0%,rgba(6,13,57,.9) 48%,rgba(6,13,57,.96) 100%)}}
+
 .foot-h{font-size:14px;color:#fff;margin:0 0 14px;font-weight:600;font-family:var(--sans)}
 .h4{font-family:var(--serif);font-weight:500;font-size:22px;margin:2px 0 0;line-height:1.2}
