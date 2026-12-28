@@ -330,7 +330,7 @@ const pages = []; // for sitemap: [path, lastmod, priority]
 const EXTRA_KEEP = []; // built pages kept out of the sitemap (noindex)
 const add = (urlPath, html, priority = "0.7", lastmod = BUILD_DATE) => { write(urlPath === "/" ? "index.html" : urlPath.replace(/^\//, "") + "index.html", html); pages.push([urlPath, lastmod, priority]); };
 
-const CAT_TILE_IMG = { restaurants: "types/italian.jpg", "things-to-do": "types/arcade.jpg", parks: "photos/area-beachside.jpg", shopping: "types/boutique.jpg", home: "types/hvac.jpg", health: "types/doctor.jpg", beauty: "types/salon.jpg" };
+const CAT_TILE_IMG = { restaurants: "types/italian.jpg", "things-to-do": "types/arcade.jpg", parks: "types/beach.jpg", shopping: "types/boutique.jpg", home: "types/hvac.jpg", health: "types/doctor.jpg", beauty: "types/salon.jpg" };
 // ---------- Jobs data (pages are built further down) ----------
 const JOB_CITIES = ["Delray Beach", "Boynton Beach", "Boca Raton"];
 const JOB_CITY_TEXT = {
