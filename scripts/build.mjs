@@ -12,9 +12,9 @@ const SITE = "https://delraylist.com";
 const BUILD_DATE = new Date().toISOString().slice(0, 10);
 // ---------- Payments (Stripe payment links) ----------
 // Paste each Stripe payment link here once it exists. While a link is empty, its buttons send people to the contact page instead.
-const STRIPE_FEATURED_MONTHLY = "";   // Featured listing, $19/month
-const STRIPE_FEATURED_LIFETIME = "";  // Featured listing, $49 one time (lifetime)
-const STRIPE_JOB_POST = "";           // Featured job post, $19/month
+const STRIPE_FEATURED_MONTHLY = "https://buy.stripe.com/cNi3cwf6Z8Kydan8gM1Fe0B";   // Featured listing, $19/month
+const STRIPE_FEATURED_LIFETIME = "https://buy.stripe.com/6oU9AU2kd0e26LZ8gM1Fe0C";  // Featured listing, $49 one time (lifetime)
+const STRIPE_JOB_POST = "https://buy.stripe.com/9B614o8IBbWKdan0Ok1Fe0D";           // Featured job post, $19/month
 const PAY_FALLBACK = "/contact/#paid-options";
 const payLink = (stripeUrl) => stripeUrl || PAY_FALLBACK;
 const payLinkAbs = (stripeUrl) => stripeUrl || SITE + PAY_FALLBACK;
