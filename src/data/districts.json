@@ -1,0 +1,322 @@
+{
+ "atlantic-avenue": {
+  "name": "Atlantic Avenue",
+  "schema": "Place",
+  "street": "East Atlantic Avenue",
+  "zip": "33444",
+  "checked": "2026-12-27",
+  "glance": [
+   [
+    "Where",
+    "East Atlantic Avenue, from Swinton Avenue to A1A and the beach"
+   ],
+   [
+    "Getting there",
+    "I-95 exit 52, then east on Atlantic Avenue"
+   ],
+   [
+    "Street parking",
+    "$4 an hour on the Avenue west of the Intracoastal; free before 11am"
+   ],
+   [
+    "City garages",
+    "$1.50 an hour"
+   ],
+   [
+    "Parking questions",
+    "<a href=\"tel:5612652100\">(561) 265-2100</a>"
+   ],
+   [
+    "Saturday mornings",
+    "GreenMarket at Old School Square"
+   ]
+  ],
+  "sources": [
+   {
+    "name": "Downtown Delray Beach (DDA): parking",
+    "url": "https://downtowndelraybeach.com/parking"
+   },
+   {
+    "name": "City of Delray Beach: find parking",
+    "url": "https://delraybeachfl.gov/government/city-departments/public-works/parking/find-parking"
+   },
+   {
+    "name": "Downtown Delray Beach (DDA): official downtown guide",
+    "url": "https://downtowndelraybeach.com/"
+   },
+   {
+    "name": "The Palm Beaches: things to do in Delray Beach",
+    "url": "https://www.thepalmbeaches.com/blog/15-things-do-delray-beach"
+   },
+   {
+    "name": "City of Delray Beach",
+    "url": "https://www.delraybeachfl.gov/"
+   }
+  ],
+  "hubLabel": "Overview",
+  "hub": {
+   "title": "Atlantic Avenue Delray Beach Guide: Restaurants, Shops, Parking & Things to Do",
+   "meta": "A local guide to Atlantic Avenue in Delray Beach, FL: 40 places to eat and drink, 12 shops, city parking rates and garages, Old School Square, the GreenMarket and the beach.",
+   "h1": "Atlantic Avenue, Delray Beach: The Complete Guide",
+   "sub": "Where to eat, shop and park on the main street of downtown Delray Beach, updated December 2026.",
+   "faqs": [
+    {
+     "q": "Where is Atlantic Avenue in Delray Beach?",
+     "a": "Atlantic Avenue runs east and west through the middle of Delray Beach. From I-95, take exit 52 and head east. The main downtown stretch runs from Swinton Avenue, at Old School Square, across the Intracoastal Waterway to A1A and the public beach."
+    },
+    {
+     "q": "How much is parking on Atlantic Avenue?",
+     "a": "City meters on Atlantic Avenue cost $4 an hour. Metered side streets nearby are $3 an hour, city lots are $2 an hour and city garages are $1.50 an hour. See our <a href=\"/atlantic-avenue/parking/\">parking guide</a> for details."
+    },
+    {
+     "q": "Is there free parking near Atlantic Avenue?",
+     "a": "Yes. The Downtown Development Authority says there is free parking on side streets and in lots more than a block off Atlantic Avenue. On the Avenue itself, between Swinton Avenue and the Intracoastal, parking is free before 11am."
+    },
+    {
+     "q": "Can you walk from Atlantic Avenue to the beach?",
+     "a": "Yes. Atlantic Avenue ends at A1A and Delray Municipal Beach. From the downtown blocks, walk east over the Intracoastal Waterway bridge."
+    }
+   ]
+  },
+  "pages": [
+   {
+    "slug": "restaurants",
+    "label": "Restaurants",
+    "title": "Atlantic Avenue Restaurants, Delray Beach: 40 Places to Eat & Drink",
+    "meta": "Every Atlantic Avenue restaurant, bar and cafe in our Delray Beach directory: 23 restaurants, 7 bars and 10 cafes and dessert shops, with hours and phone numbers.",
+    "h1": "Atlantic Avenue Restaurants: Where to Eat on the Avenue",
+    "sub": "Restaurants, bars, cafes and dessert shops on Atlantic Avenue, with hours and phone numbers.",
+    "faqs": [
+     {
+      "q": "How many restaurants are on Atlantic Avenue in Delray Beach?",
+      "a": "Our directory lists 40 places to eat and drink with an Atlantic Avenue address, including restaurants, bars, cafes and dessert shops. More are on the side streets downtown and in Pineapple Grove."
+     },
+     {
+      "q": "Do Atlantic Avenue restaurants take reservations?",
+      "a": "Many do, and weekend evenings are the busiest times. Check each restaurant's listing for its website and phone number, and book ahead when you can."
+     },
+     {
+      "q": "Where should I park for dinner on Atlantic Avenue?",
+      "a": "The city garages a block or so off the Avenue cost $1.50 an hour, compared with $4 an hour at meters on the Avenue. See our <a href=\"/atlantic-avenue/parking/\">parking guide</a>."
+     }
+    ]
+   },
+   {
+    "slug": "shopping",
+    "label": "Shopping",
+    "title": "Atlantic Avenue Shopping, Delray Beach: Boutiques, Gifts & Surf Shops",
+    "meta": "A guide to shopping on Atlantic Avenue in Delray Beach, FL: 12 boutiques, gift shops and surf shops in our directory, with hours and phone numbers.",
+    "h1": "Atlantic Avenue Shopping Guide",
+    "sub": "Boutiques, gift shops, surf shops and salons on the Avenue.",
+    "faqs": [
+     {
+      "q": "What kind of shops are on Atlantic Avenue?",
+      "a": "Mostly independent shops: women's boutiques, gift and stationery shops, surf shops, a shoe store, a wine shop and specialty stores. See the table above for the shops in our directory."
+     },
+     {
+      "q": "When is the Delray Beach GreenMarket?",
+      "a": "The GreenMarket is held on Saturday mornings at Old School Square, at Atlantic and Swinton avenues. Hours vary by season, so check the market's listing before you go."
+     }
+    ]
+   },
+   {
+    "slug": "things-to-do",
+    "label": "Things to do",
+    "title": "Things to Do on Atlantic Avenue, Delray Beach: Museums, Market & Beach",
+    "meta": "Things to do on and around Atlantic Avenue in Delray Beach, FL: Old School Square and the Cornell Art Museum, the Saturday GreenMarket, Veterans Park, cruises, tennis and the beach.",
+    "h1": "Things to Do on Atlantic Avenue",
+    "sub": "Old School Square, the Saturday GreenMarket, the waterfront and the beach.",
+    "faqs": [
+     {
+      "q": "What is there to do on Atlantic Avenue besides eat?",
+      "a": "Visit the Cornell Art Museum at Old School Square, shop the Saturday GreenMarket, walk Veterans Park on the Intracoastal Waterway, take a sightseeing cruise, play tennis or pickleball at the Delray Beach Tennis Center, or walk east to the beach."
+     },
+     {
+      "q": "What is Old School Square?",
+      "a": "Old School Square is a restored school campus at Atlantic and Swinton avenues. It is home to the Cornell Art Museum, the Crest Theatre and an outdoor amphitheatre."
+     }
+    ]
+   },
+   {
+    "slug": "parking",
+    "label": "Parking and getting there",
+    "title": "Atlantic Avenue Parking, Delray Beach: Rates, Garages & Free Options",
+    "meta": "Where to park for Atlantic Avenue in Delray Beach: $4 an hour on the Avenue, $1.50 an hour in city garages, free side streets a block away, how to pay and how to get there.",
+    "h1": "Atlantic Avenue Parking and Getting There",
+    "sub": "City rates, garages, free options and directions for downtown Delray Beach.",
+    "faqs": [
+     {
+      "q": "How much does it cost to park in the Delray Beach city garages?",
+      "a": "City garages downtown cost $1.50 an hour, and they charge at all hours. The city garages are the Old School Square Garage, the Robert Federspiel Garage and the 4th &amp; 5th Delray Garage."
+     },
+     {
+      "q": "What hours are the Atlantic Avenue meters enforced?",
+      "a": "Between Swinton Avenue and the Intracoastal, meters on Atlantic Avenue are enforced from 11am to 9pm Sunday through Thursday and 11am to 2am on Friday and Saturday. Parking is free before 11am, and there is a three-hour limit."
+     },
+     {
+      "q": "How do I pay for parking in downtown Delray Beach?",
+      "a": "Pay at the meter or pay station, or use the ParkMobile app on your phone."
+     },
+     {
+      "q": "Who do I call about parking in Delray Beach?",
+      "a": "The Park Delray Beach office is at (561) 265-2100. It is inside the Old School Square Garage at 95 NE 1st Avenue and is open Monday through Friday from 9am to 5pm."
+     }
+    ]
+   }
+  ]
+ },
+ "pineapple-grove": {
+  "name": "Pineapple Grove",
+  "schema": "Place",
+  "street": "NE 2nd Avenue",
+  "zip": "33444",
+  "checked": "2026-12-27",
+  "glance": [
+   [
+    "Where",
+    "NE 2nd Avenue, just north of Atlantic Avenue"
+   ],
+   [
+    "Known for",
+    "Murals, galleries, restaurants and Arts Garage"
+   ],
+   [
+    "Getting there",
+    "I-95 exit 52, east on Atlantic Avenue, north on NE 2nd Avenue"
+   ],
+   [
+    "Closest city garage",
+    "Old School Square Garage, 95 NE 1st Avenue, $1.50 an hour"
+   ],
+   [
+    "Arts Garage",
+    "94 NE 2nd Avenue"
+   ],
+   [
+    "Parking questions",
+    "<a href=\"tel:5612652100\">(561) 265-2100</a>"
+   ]
+  ],
+  "sources": [
+   {
+    "name": "The Palm Beaches: Pineapple Grove Arts District",
+    "url": "https://www.thepalmbeaches.com/explore-cities/pineapple-arts-district"
+   },
+   {
+    "name": "Downtown Delray Beach (DDA): Pineapple Grove Arts District",
+    "url": "https://downtowndelraybeach.com/PineappleGroveArtsDistrict"
+   },
+   {
+    "name": "Downtown Delray Beach (DDA): Pineapple Mural",
+    "url": "https://downtowndelraybeach.com/go/pineapple-mural"
+   },
+   {
+    "name": "Palm Beach Illustrated: Pineapple Grove",
+    "url": "https://www.palmbeachillustrated.com/pineapple-grove-find-your-groove-in-the-grove/"
+   },
+   {
+    "name": "Downtown Delray Beach (DDA): parking",
+    "url": "https://downtowndelraybeach.com/parking"
+   },
+   {
+    "name": "City of Delray Beach: find parking",
+    "url": "https://delraybeachfl.gov/government/city-departments/public-works/parking/find-parking"
+   }
+  ],
+  "hubLabel": "Overview",
+  "hub": {
+   "title": "Pineapple Grove Delray Beach Guide: Restaurants, Art, Shops & Parking",
+   "meta": "A local guide to the Pineapple Grove Arts District in Delray Beach, FL: 20 places to eat and drink, murals and galleries, Arts Garage, shops, and where to park.",
+   "h1": "Pineapple Grove, Delray Beach: The Complete Guide",
+   "sub": "Murals, galleries, restaurants and where to park in the Delray Beach arts district, updated December 2026.",
+   "faqs": [
+    {
+     "q": "Where is Pineapple Grove in Delray Beach?",
+     "a": "Pineapple Grove is along NE 2nd Avenue, starting just north of Atlantic Avenue in downtown Delray Beach. The Dancing Pineapples mural marks the entrance near the corner of Atlantic Avenue and NE 2nd Avenue."
+    },
+    {
+     "q": "What is Pineapple Grove known for?",
+     "a": "It is the city's arts district, known for murals and public art, galleries and working artist studios, independent shops, restaurants and live shows at Arts Garage."
+    },
+    {
+     "q": "Where do I park for Pineapple Grove?",
+     "a": "The city's Old School Square Garage at 95 NE 1st Avenue is one block west of NE 2nd Avenue and costs $1.50 an hour. There are also metered side streets near Atlantic Avenue. See our <a href=\"/pineapple-grove/parking/\">parking guide</a>."
+    },
+    {
+     "q": "Can you walk from Pineapple Grove to Atlantic Avenue?",
+     "a": "Yes. The district starts at Atlantic Avenue, so the two are a few steps apart."
+    }
+   ]
+  },
+  "pages": [
+   {
+    "slug": "restaurants",
+    "label": "Restaurants",
+    "title": "Pineapple Grove Restaurants, Delray Beach: 20 Places to Eat & Drink",
+    "meta": "Every Pineapple Grove restaurant, cafe and bar in our Delray Beach directory: 12 restaurants plus coffee shops, bakeries and pubs, with hours and phone numbers.",
+    "h1": "Pineapple Grove Restaurants: Where to Eat in the Arts District",
+    "sub": "Restaurants, cafes and bars in Pineapple Grove, with hours and phone numbers.",
+    "faqs": [
+     {
+      "q": "How many restaurants are in Pineapple Grove?",
+      "a": "Our directory lists 20 places to eat and drink in Pineapple Grove, including restaurants, coffee shops, bakeries and pubs."
+     },
+     {
+      "q": "Is Pineapple Grove good for coffee or breakfast?",
+      "a": "Yes. The district has several coffee shops, cafes and bakeries. See the coffee and casual bites table above for hours."
+     }
+    ]
+   },
+   {
+    "slug": "shopping",
+    "label": "Shops",
+    "title": "Pineapple Grove Shopping, Delray Beach: Boutiques, Markets & Salons",
+    "meta": "A guide to the shops and salons of the Pineapple Grove Arts District in Delray Beach, FL, with hours and phone numbers.",
+    "h1": "Pineapple Grove Shops and Salons",
+    "sub": "Independent shops, markets and salons in the arts district.",
+    "faqs": [
+     {
+      "q": "What shops are in Pineapple Grove?",
+      "a": "Small independent shops, including a clothing and home boutique, a wine shop and a produce market, and a hair salon. See the table above for the shops in our directory."
+     }
+    ]
+   },
+   {
+    "slug": "things-to-do",
+    "label": "Things to do",
+    "title": "Things to Do in Pineapple Grove, Delray Beach: Murals, Galleries & Arts Garage",
+    "meta": "Things to do in the Pineapple Grove Arts District in Delray Beach, FL: the Dancing Pineapples mural, public art, galleries, Artists Alley and live shows at Arts Garage.",
+    "h1": "Things to Do in Pineapple Grove",
+    "sub": "Murals, galleries, studios and live shows in the Delray Beach arts district.",
+    "faqs": [
+     {
+      "q": "Where is the Dancing Pineapples mural?",
+      "a": "The Dancing Pineapples mural, by artist Anita Lovitt, is at the entrance to Pineapple Grove near the corner of Atlantic Avenue and NE 2nd Avenue."
+     },
+     {
+      "q": "What is Arts Garage?",
+      "a": "Arts Garage is a performing arts venue at 94 NE 2nd Avenue in Pineapple Grove, with live music, performances and exhibitions."
+     }
+    ]
+   },
+   {
+    "slug": "parking",
+    "label": "Parking and getting there",
+    "title": "Pineapple Grove Parking, Delray Beach: Garage, Meters & Free Options",
+    "meta": "Where to park for Pineapple Grove in Delray Beach: the Old School Square Garage at $1.50 an hour, metered side streets, free options and directions.",
+    "h1": "Pineapple Grove Parking and Getting There",
+    "sub": "The closest garage, city rates, free options and directions.",
+    "faqs": [
+     {
+      "q": "What is the closest parking garage to Pineapple Grove?",
+      "a": "The city's Old School Square Garage at 95 NE 1st Avenue, one block west of NE 2nd Avenue. City garages cost $1.50 an hour."
+     },
+     {
+      "q": "Is there free parking in Pineapple Grove?",
+      "a": "The Downtown Development Authority says there is free parking on side streets and in lots more than a block off Atlantic Avenue. Check the signs where you park."
+     }
+    ]
+   }
+  ]
+ }
+}

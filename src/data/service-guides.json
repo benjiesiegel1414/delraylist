@@ -1,0 +1,709 @@
+{
+ "hvac": {
+  "faqs": [
+   {
+    "q": "Do AC contractors need a license in Florida?",
+    "a": "Yes. Air conditioning repair or replacement must be done by a contractor licensed through the Florida Department of Business and Professional Regulation (DBPR). Florida issues Class A and Class B air conditioning contractor licenses."
+   },
+   {
+    "q": "How do I check an AC contractor's license in Florida?",
+    "a": "Search the contractor's name or license number with the Verify a License tool at myfloridalicense.com, the DBPR website. It shows the license status and any complaints on file."
+   }
+  ]
+ },
+ "plumbers": {
+  "faqs": [
+   {
+    "q": "Do plumbers need a license in Florida?",
+    "a": "Yes. Plumbing work must be done by a contractor licensed through the Florida Department of Business and Professional Regulation (DBPR). You can verify a license at myfloridalicense.com before hiring."
+   }
+  ]
+ },
+ "auto-repair": {
+  "faqs": [
+   {
+    "q": "Are auto repair shops regulated in Florida?",
+    "a": "Yes. Under the Florida Motor Vehicle Repair Act, repair shops must register with the Florida Department of Agriculture and Consumer Services (FDACS) before doing business. You can look up a shop on the FDACS website."
+   },
+   {
+    "q": "Should I get a written estimate for car repairs?",
+    "a": "Yes. Ask for a written estimate before any work begins, and ask the shop to call you for approval if the cost will be higher than the estimate."
+   }
+  ]
+ },
+ "med-spas": {
+  "faqs": [
+   {
+    "q": "What treatments do Delray Beach med spas offer?",
+    "a": "Common offerings include facials, massage, injectables, laser treatments, body contouring and IV therapy. Menus vary, so check the spa's site or call."
+   },
+   {
+    "q": "How do I choose a safe med spa?",
+    "a": "Ask who performs injectables and laser treatments and what license they hold, confirm there is physician oversight, and start with a consultation before buying a package. You can check a Florida health care license with the Florida Department of Health's license verification tool."
+   }
+  ]
+ },
+ "dentists": {
+  "heading": "Choosing a dentist in Delray Beach: what to know",
+  "paras": [
+   "Delray Beach and the rest of southern Palm Beach County have a wide choice of general and family dental practices, so the decision is usually about fit rather than availability. Start with the basics for your household: hours that work around school and work schedules, a team that is comfortable with young children or anxious adults, and whether the office handles crowns, root canals and implants in house or refers them out. Confirm network status with your insurer directly, because carrier directories and practice websites are not always current.",
+   "Dentists and dental hygienists in Florida are licensed through the Florida Department of Health. Its online license verification shows the license status and whether there is any discipline or public complaint on file, and checking takes a minute. At the first visit, ask for a written treatment plan with estimated insurance coverage before any work begins, how the office handles a cracked tooth or swelling after hours, and whether recent X-rays can be sent over from your previous dentist so they are not repeated."
+  ],
+  "faqs": [
+   {
+    "q": "How do I check if a dentist is licensed in Florida?",
+    "a": "Use the Florida Department of Health's online license verification. It lists the dentist's license status and whether any discipline or public complaints are on file."
+   },
+   {
+    "q": "Is it normal to get a second opinion on dental work?",
+    "a": "Yes. Asking for a second opinion on major work such as crowns, implants or root canals is normal, and a good practice will not object."
+   }
+  ]
+ },
+ "orthodontists": {
+  "heading": "Choosing an orthodontist in Delray Beach: what to know",
+  "paras": [
+   "Orthodontic treatment usually lasts a year or more, so pick an office you can get to easily from home, school or work. Most orthodontists offer a free first consultation, which makes it easy to compare two opinions on timing, the type of braces or aligners, and total cost.",
+   "Orthodontists are licensed dentists with additional specialty training, and Florida dental licenses can be checked with the Florida Department of Health's license verification tool. Ask for the full treatment fee in writing, what it includes (records, emergency visits, retainers) and how payment plans work. If you have dental insurance, ask whether it has a separate orthodontic benefit and a lifetime maximum."
+  ],
+  "faqs": [
+   {
+    "q": "When should a child first see an orthodontist?",
+    "a": "Many orthodontists like to see children for a first check while they still have some baby teeth, even if treatment starts later. Your dentist can tell you when a visit makes sense."
+   },
+   {
+    "q": "Do orthodontists in Delray Beach treat adults?",
+    "a": "Yes. Most practices treat adults as well as children and teens, with options that include braces and clear aligners."
+   }
+  ]
+ },
+ "pediatricians": {
+  "heading": "Choosing a pediatrician in Delray Beach: what to know",
+  "paras": [
+   "A pediatrician is someone you will see often in the first years, so convenience matters along with fit. Ask whether the practice is accepting new patients, which insurance plans it takes, how same-day sick visits work and who answers the phone after hours. If you are expecting, many practices offer a short meet-and-greet before the baby arrives.",
+   "Florida schools ask for two health forms when a child enrolls. The Florida Certification of Immunization, Form DH 680, documents required vaccines, and the School Entry Health Exam, Form DH 3040, documents a physical exam completed within the 12 months before entry. The School District of Palm Beach County requires them for students who are new to the district and for students entering kindergarten and seventh grade, so schedule well-child visits and physicals before the back-to-school rush."
+  ],
+  "faqs": [
+   {
+    "q": "What health forms do Palm Beach County schools require?",
+    "a": "New students need a Florida Certification of Immunization (Form DH 680) and a School Entry Health Exam (Form DH 3040) completed within the past 12 months. A pediatrician's office can complete both."
+   },
+   {
+    "q": "How do I check a pediatrician's license in Florida?",
+    "a": "Use the Florida Department of Health's online license verification, which shows a physician's license status and any discipline on file."
+   }
+  ]
+ },
+ "primary-care": {
+  "heading": "Choosing a primary care doctor in Delray Beach: what to know",
+  "paras": [
+   "A good primary care office makes everything else easier, from annual physicals to referrals. Before you book, ask whether the practice is accepting new patients, which insurance plans it takes (including your specific Medicare Advantage plan, if you have one), how long new patients wait for a first visit and whether it offers same-day sick appointments or telehealth.",
+   "It also helps to know which hospital system a practice is affiliated with, since that often shapes where you are referred for imaging, specialists and procedures. Physicians in Florida are licensed through the Florida Department of Health, and its online license verification shows a doctor's license status and any discipline on file. Seasonal residents should ask how the office handles prescription refills and records while they are away."
+  ],
+  "faqs": [
+   {
+    "q": "How do I verify a doctor's license in Florida?",
+    "a": "Search the doctor's name in the Florida Department of Health's license verification tool. It shows license status and any discipline or public complaints."
+   },
+   {
+    "q": "Are Delray Beach primary care doctors accepting new patients?",
+    "a": "Many are, but availability changes. Call the office to confirm it is taking new patients with your insurance plan before you schedule."
+   }
+  ]
+ },
+ "urgent-care": {
+  "heading": "Urgent care in Delray Beach: what to know",
+  "paras": [
+   "Urgent care clinics handle problems that need attention today but are not emergencies: sprains, minor cuts, sore throats, ear infections, rashes and similar complaints. Most take walk-ins, and many let you check in online to shorten the wait. Bring a photo ID, your insurance card and a list of the medicines you take.",
+   "Know the limits. Chest pain, trouble breathing, signs of a stroke, serious injuries and heavy bleeding belong in an emergency room, and in an emergency you should call 911. Before you go to urgent care, check the clinic's hours, since they vary by day, and ask whether it is in network for your insurance and what a self-pay visit costs if you are uninsured."
+  ],
+  "faqs": [
+   {
+    "q": "When should I go to urgent care instead of the ER?",
+    "a": "Urgent care is for minor illnesses and injuries that are not life threatening. For chest pain, trouble breathing, stroke symptoms or serious injuries, call 911 or go to the nearest emergency room."
+   },
+   {
+    "q": "Do urgent care clinics in Delray Beach take walk-ins?",
+    "a": "Most do, and many also offer online check-in. Hours vary, so check the clinic's listing or website before you go."
+   }
+  ]
+ },
+ "dermatologists": {
+  "heading": "Choosing a dermatologist in Delray Beach: what to know",
+  "paras": [
+   "South Florida's year-round sun makes regular skin checks a sensible habit, and dermatology offices here handle everything from full-body skin exams and mole checks to acne, rashes and cosmetic treatments. New-patient appointments can book out weeks ahead, so call early, and ask whether you will see a dermatologist or a physician assistant or nurse practitioner at your visit.",
+   "Confirm the practice is in network with your insurance, and ask which services are considered medical and which are cosmetic, since cosmetic treatments are usually paid out of pocket. Physicians in Florida are licensed through the Florida Department of Health, and its online license verification shows a doctor's license status and any discipline on file."
+  ],
+  "faqs": [
+   {
+    "q": "How often should I get a skin check?",
+    "a": "Ask your dermatologist what schedule fits your skin type and history. Many people who spend a lot of time in the sun choose a yearly full-body exam."
+   },
+   {
+    "q": "Do dermatologists in Delray Beach offer cosmetic treatments?",
+    "a": "Many practices offer both medical and cosmetic dermatology. Cosmetic services are usually not covered by insurance, so ask for prices up front."
+   }
+  ]
+ },
+ "eye-doctors": {
+  "heading": "Choosing an eye doctor in Delray Beach: what to know",
+  "paras": [
+   "Start by deciding what kind of visit you need. Optometrists provide routine eye exams, glasses and contact lens fittings and manage many common eye conditions. Ophthalmologists are medical doctors who also perform eye surgery, such as cataract surgery. Many offices have both, or refer between them.",
+   "Vision plans and medical insurance cover different things, so ask which one applies to your visit. Bring your current glasses, your contact lens boxes and a list of your medicines, and ask whether your pupils will be dilated so you can plan a ride home. Optometrists and physicians in Florida are licensed through the Florida Department of Health, and you can check a license with its online verification tool."
+  ],
+  "faqs": [
+   {
+    "q": "What is the difference between an optometrist and an ophthalmologist?",
+    "a": "An optometrist provides eye exams, prescriptions for glasses and contacts and care for many eye conditions. An ophthalmologist is a medical doctor who can also perform eye surgery."
+   },
+   {
+    "q": "Does medical insurance cover eye exams?",
+    "a": "It depends on the reason for the visit. Routine vision exams are usually covered by a vision plan, while medical eye problems are often billed to health insurance. Ask the office before your appointment."
+   }
+  ]
+ },
+ "physical-therapy": {
+  "heading": "Choosing a physical therapist in Delray Beach: what to know",
+  "paras": [
+   "Physical therapy works best when you can go consistently, so choose a clinic close to home or work with appointment times you can keep. Ask how long each session lasts, how much one-on-one time you get with the therapist and whether the clinic has experience with your specific problem, whether that is a joint replacement, a sports injury, back pain or balance.",
+   "Before your first visit, ask your insurer how many visits are covered, what your copay is and whether a doctor's referral is needed. Physical therapists in Florida are licensed through the Florida Department of Health, and its online license verification shows a therapist's license status. A good clinic will give you a home exercise plan and clear goals so you can see progress."
+  ],
+  "faqs": [
+   {
+    "q": "Do I need a referral for physical therapy?",
+    "a": "Ask your insurance plan and the clinic. Some plans want a doctor's referral before they will cover physical therapy visits."
+   },
+   {
+    "q": "How do I check a physical therapist's license in Florida?",
+    "a": "Use the Florida Department of Health's online license verification tool to confirm that a therapist holds an active license."
+   }
+  ]
+ },
+ "chiropractors": {
+  "heading": "Choosing a chiropractor in Delray Beach: what to know",
+  "paras": [
+   "People see chiropractors for back and neck pain, headaches and injuries from car accidents or sports. At a first visit, expect a health history and an exam, and ask the chiropractor to explain what they found, what treatment they recommend, how many visits they expect and how you will know it is working.",
+   "Chiropractic physicians in Florida are licensed through the Florida Department of Health and its Board of Chiropractic Medicine, and the department's online license verification shows license status and any discipline on file. Check whether your insurance covers chiropractic visits, and take your time before agreeing to a long prepaid treatment package on the first day."
+  ],
+  "faqs": [
+   {
+    "q": "How do I check a chiropractor's license in Florida?",
+    "a": "Search the Florida Department of Health's license verification tool, which lists license status and any discipline or public complaints."
+   },
+   {
+    "q": "Does insurance cover chiropractic care?",
+    "a": "Many plans cover some chiropractic visits, often with a yearly limit. Ask your insurer and the office before you start."
+   }
+  ]
+ },
+ "counseling": {
+  "heading": "Finding a counselor or therapist in Delray Beach: what to know",
+  "paras": [
+   "Fit matters more than anything else in therapy. Look for a counselor whose training matches what you want help with, such as anxiety, depression, grief, couples or family issues, and ask about their approach, session length and availability. Many practices offer a short free phone call so you can decide whether it feels right before you book.",
+   "In Florida, mental health counselors, marriage and family therapists and clinical social workers are licensed through the Florida Department of Health. Its online license verification shows whether a license is active and whether there is any discipline on file. Ask whether the practice takes your insurance, what the self-pay rate is and whether it can provide a superbill for out-of-network reimbursement. If you or someone you know is in crisis, call or text 988, the Suicide and Crisis Lifeline, or call 911."
+  ],
+  "faqs": [
+   {
+    "q": "How do I check a therapist's license in Florida?",
+    "a": "Use the Florida Department of Health's license verification tool. It shows whether a counselor, therapist or social worker holds an active Florida license."
+   },
+   {
+    "q": "Do therapists in Delray Beach offer online sessions?",
+    "a": "Many do. Ask the practice whether telehealth is available and whether your insurance covers it."
+   }
+  ]
+ },
+ "senior-living": {
+  "heading": "Choosing a senior living community in Delray Beach: what to know",
+  "paras": [
+   "Senior living options around Delray Beach include independent living, assisted living and memory care, and some communities offer more than one level of care on the same campus. Start with an honest look at the help your loved one needs now and may need in a few years, such as medication reminders, bathing, dressing or supervision for memory loss, because that determines which setting fits. Visit more than once, including at a meal, and talk with residents and families if you can.",
+   "Assisted living facilities in Florida are licensed by the Agency for Health Care Administration (AHCA). Its FloridaHealthFinder website lets you search for a facility, confirm that it is licensed and read its inspection reports. Before you sign, ask for a written list of what the monthly fee includes, what costs extra, how and when fees can go up, and what happens if a resident's care needs change."
+  ],
+  "faqs": [
+   {
+    "q": "Who licenses assisted living facilities in Florida?",
+    "a": "The Florida Agency for Health Care Administration (AHCA) licenses and inspects assisted living facilities. You can look up a facility and its inspection reports on FloridaHealthFinder."
+   },
+   {
+    "q": "What should I ask on a senior living tour?",
+    "a": "Ask what the monthly fee includes, what costs extra, how staffing works overnight, how care needs are assessed and how often fees have gone up in recent years."
+   }
+  ]
+ },
+ "veterinarians": {
+  "heading": "Finding a veterinarian in Delray Beach: what to know",
+  "paras": [
+   "Pet owners in Delray Beach can choose from general practice clinics, larger animal hospitals and emergency care. Think about what your pet will need over the next several years, not just the next visit. A young dog that spends time at the dog park, the beach or a boarding facility needs different care than an older indoor cat. Ask whether the clinic sees your type of animal routinely, whether one doctor will follow your pet over time and where the clinic sends patients for after-hours emergencies.",
+   "Veterinarians in Florida are licensed through the Florida Department of Business and Professional Regulation (DBPR), and you can check a license at myfloridalicense.com. South Florida's warm weather means fleas, ticks and mosquitoes are a year-round concern, so ask about parasite and heartworm prevention at your first visit. Bring vaccine records and any medical history, and ask for a written estimate before dental work, surgery or other procedures."
+  ],
+  "faqs": [
+   {
+    "q": "How do I check a veterinarian's license in Florida?",
+    "a": "Search the veterinarian's name with the Verify a License tool at myfloridalicense.com, the website of the Florida Department of Business and Professional Regulation."
+   },
+   {
+    "q": "Is there an emergency vet near Delray Beach?",
+    "a": "Yes. Our directory includes emergency veterinary care. Save the phone number and address before you need them, and call ahead on the way if you can."
+   }
+  ]
+ },
+ "dog-grooming": {
+  "heading": "Dog grooming and boarding in Delray Beach: what to know",
+  "paras": [
+   "Groomers, daycares and boarding facilities usually ask for proof of current vaccines before a first visit, so have your vet records ready. For grooming, tell the groomer about any skin problems, matting or anxiety, and ask how long your dog will be there. In the South Florida heat, many owners keep coats shorter in summer, and your groomer can suggest what suits your dog's breed.",
+   "For daycare and boarding, tour the facility first. Ask how dogs are grouped for play, how many staff members supervise, where dogs sleep, what happens in a medical emergency and whether a trial day is required. Holiday weeks and the winter season fill up early, so book boarding well ahead."
+  ],
+  "faqs": [
+   {
+    "q": "What vaccines do dog boarding facilities require?",
+    "a": "Requirements vary by facility, but most ask for proof of current core vaccines from your veterinarian. Ask for the list when you book."
+   },
+   {
+    "q": "How far ahead should I book boarding in Delray Beach?",
+    "a": "For holidays and school breaks, book as early as you can. Popular facilities fill weeks in advance."
+   }
+  ]
+ },
+ "gyms": {
+  "heading": "Choosing a gym in Delray Beach: what to know",
+  "paras": [
+   "Delray Beach has everything from full-service gyms to small boutique studios for Pilates, yoga, barre, boxing and strength training. The best choice is usually the one you will actually get to, so look at location, class times and parking first. Most gyms and studios offer a trial class or a short introductory deal, and it is worth trying it at the time of day you plan to work out.",
+   "Read the contract before you sign. Ask about the length of the commitment, how to cancel or freeze a membership, annual fees and what happens if you move. In Florida, most health studios must register with the Florida Department of Agriculture and Consumer Services (FDACS), and you can look up a business on the FDACS website."
+  ],
+  "faqs": [
+   {
+    "q": "Do gyms in Delray Beach offer free trials?",
+    "a": "Many gyms and studios offer a free or reduced trial class or a short guest pass. Ask before you visit, and try it at the time of day you plan to work out."
+   },
+   {
+    "q": "What should I check before signing a gym contract?",
+    "a": "Check the length of the commitment, the cancellation and freeze policies, annual or maintenance fees and how to cancel if you move."
+   }
+  ]
+ },
+ "martial-arts": {
+  "heading": "Choosing a martial arts school in Delray Beach: what to know",
+  "paras": [
+   "Martial arts schools vary widely in style and focus. Some concentrate on kids' classes that build confidence and discipline, while others train adults in jiu-jitsu, boxing or self-defense. Watch a class at the right age and level before you sign up, and look at how instructors work with beginners.",
+   "Most schools offer a free or low-cost trial class. Ask about class size, the schedule, belt testing fees, uniform and equipment costs and the length of any contract. For children, ask how instructors are trained and screened and how the school handles safety during sparring."
+  ],
+  "faqs": [
+   {
+    "q": "What age can kids start martial arts?",
+    "a": "It depends on the school. Many offer classes for young children, with separate groups by age. Ask each school which class fits your child."
+   },
+   {
+    "q": "Are there extra costs beyond tuition?",
+    "a": "Often, yes. Ask about uniforms, protective gear, belt testing fees and tournament fees before you enroll."
+   }
+  ]
+ },
+ "kids-activities": {
+  "heading": "Kids activities in Delray Beach: what to know",
+  "paras": [
+   "From gymnastics and music lessons to martial arts and art classes, Delray Beach has plenty of ways to keep kids busy after school and on weekends. Start with what your child is curious about, then look for a program with a trial class so they can try it before you commit to a full session.",
+   "Ask about class size, the ages grouped together, instructor experience and background screening, and the make-up policy for missed classes. Summer camps and school-break camps fill early, so register as soon as dates are posted. Our directory also lists indoor playgrounds and kid-friendly museums for days when you just need somewhere to go."
+  ],
+  "faqs": [
+   {
+    "q": "Do kids classes in Delray Beach offer trial lessons?",
+    "a": "Many do. Ask whether you can try one class before signing up for a full session."
+   },
+   {
+    "q": "When should I sign up for summer camp?",
+    "a": "As early as you can. Popular camps fill quickly once registration opens."
+   }
+  ]
+ },
+ "dance-studios": {
+  "heading": "Choosing a dance studio in Delray Beach: what to know",
+  "paras": [
+   "Dance studios range from relaxed recreational classes to competitive teams that rehearse several days a week. Decide which you want first, then ask each studio about its styles, class levels and schedule. A trial class is the easiest way to see whether your child, or you, feel at home.",
+   "Ask about tuition, registration fees, recital and costume costs and the dress code before you enroll, since extras add up. Fall registration often opens in summer, and popular class times fill first."
+  ],
+  "faqs": [
+   {
+    "q": "Do dance studios offer trial classes?",
+    "a": "Many do. Ask the studio whether you can try a class before you register."
+   },
+   {
+    "q": "What extra costs come with dance classes?",
+    "a": "Recital fees, costumes, shoes and competition fees are common extras. Ask for a full list up front."
+   }
+  ]
+ },
+ "tutoring": {
+  "heading": "Choosing a tutor in Delray Beach: what to know",
+  "paras": [
+   "Good tutoring starts with a clear goal: catching up in reading or math, staying ahead, homework support or preparing for the SAT or ACT. Ask each center whether it begins with an assessment, how it matches students with tutors and how progress is reported to parents.",
+   "Compare one-on-one sessions with small groups, and ask about scheduling, contract length and make-up sessions. For test prep, start a few months before the test date so there is time for practice tests. If your child attends a public school, their teacher can often tell you which skills to focus on first."
+  ],
+  "faqs": [
+   {
+    "q": "How do I know if my child needs a tutor?",
+    "a": "Falling grades, homework battles or feedback from a teacher are common signs. An assessment at a tutoring center can show where the gaps are."
+   },
+   {
+    "q": "When should SAT or ACT prep start?",
+    "a": "Many families start a few months before the test date, which leaves time for practice tests and review."
+   }
+  ]
+ },
+ "preschools": {
+  "heading": "Choosing a preschool in Delray Beach: what to know",
+  "paras": [
+   "Preschools in Delray Beach include play-based programs, Montessori schools and faith-based schools. Tour at drop-off or pick-up time to see the real routine, and ask about teacher qualifications and turnover, class sizes, the daily schedule, outdoor time and how the school communicates with parents. Waitlists are common, so start looking well before you need a spot.",
+   "Child care licensing works a little differently here than in most of Florida. In Palm Beach County, the Florida Department of Health in Palm Beach County administers the local child care licensing program, and its website has information about licensed programs and inspection reports. Children also need a Florida Certification of Immunization, Form DH 680, on file before they attend preschool or child care."
+  ],
+  "faqs": [
+   {
+    "q": "Who licenses child care in Palm Beach County?",
+    "a": "Palm Beach County has its own local licensing program, administered by the Florida Department of Health in Palm Beach County. Its website has information for parents, including how to find inspection reports."
+   },
+   {
+    "q": "What immunization form does a preschool need in Florida?",
+    "a": "A Florida Certification of Immunization, Form DH 680, which your child's health care provider can supply."
+   }
+  ]
+ },
+ "electricians": {
+  "heading": "Hiring an electrician in Delray Beach: what to know",
+  "paras": [
+   "Homeowners in Delray Beach call electricians for everything from a dead outlet to panel upgrades, EV chargers and whole-home generators, which get a lot of interest here because of hurricane season. For anything beyond swapping a fixture, hire a licensed electrical contractor and ask who pulls the permit.",
+   "Electrical contractors in Florida are licensed through the Florida Department of Business and Professional Regulation (DBPR). Ask to see the state license, then confirm it with the Verify a License tool at myfloridalicense.com, which also shows complaints. Get a written estimate that spells out the scope of work, materials and permit fees, and confirm the company carries liability insurance and workers' compensation."
+  ],
+  "faqs": [
+   {
+    "q": "Do electricians need a license in Florida?",
+    "a": "Yes. Electrical work must be done by a contractor licensed through the Florida Department of Business and Professional Regulation (DBPR). Verify a license at myfloridalicense.com."
+   },
+   {
+    "q": "Should I install a generator before hurricane season?",
+    "a": "If you want one, plan early. Hurricane season runs from June 1 through November 30, and installers get busy as storms approach. A licensed electrical contractor can explain your options."
+   }
+  ]
+ },
+ "roofers": {
+  "heading": "Hiring a roofer in Delray Beach: what to know",
+  "paras": [
+   "Roofs in Delray Beach deal with strong sun, heavy summer rain, salt air and the threat of hurricanes and tropical storms. After a big storm, out-of-town crews often go door to door, so take your time and check who you are dealing with. If you live in a community with a homeowners association, check the rules before you choose a roof color or material.",
+   "Roofing contractors in Florida are licensed through the Florida Department of Business and Professional Regulation (DBPR). Before you sign anything, ask to see the state license and confirm it with the Verify a License tool at myfloridalicense.com, which also shows complaints. Get a written contract that covers materials, the permit, cleanup and the warranty, and confirm the company carries liability insurance and workers' compensation. Be careful about paying in full before the work is done."
+  ],
+  "faqs": [
+   {
+    "q": "Do roofers need a license in Florida?",
+    "a": "Yes. Roofing repairs and replacements must be done by a contractor licensed through the Florida Department of Business and Professional Regulation (DBPR). You can verify a license at myfloridalicense.com."
+   },
+   {
+    "q": "What should a roofing contract include?",
+    "a": "The scope of work, materials, the permit, the timeline, cleanup, the payment schedule and the warranty on both materials and labor."
+   }
+  ]
+ },
+ "tree-service": {
+  "heading": "Hiring a tree service in Delray Beach: what to know",
+  "paras": [
+   "Palms and shade trees need regular attention in South Florida, and many homeowners schedule trimming before hurricane season, which runs from June 1 through November 30. Tree work is dangerous, so the most important questions are about insurance: ask for proof of liability coverage and workers' compensation before anyone climbs.",
+   "Look for a company with an ISA Certified Arborist on staff, especially for large trees or trees close to the house or power lines. Get the scope in writing, including debris haul-away and stump grinding, and ask whether a permit is needed. Tree removal rules vary by city and by homeowners association, so check with the City of Delray Beach or your HOA before removing a tree."
+  ],
+  "faqs": [
+   {
+    "q": "When should I trim trees before hurricane season?",
+    "a": "Hurricane season starts June 1, so many homeowners schedule trimming in spring. Tree companies get busy as storms approach."
+   },
+   {
+    "q": "Do I need a permit to remove a tree in Delray Beach?",
+    "a": "It depends on the tree and the property. Check with the City of Delray Beach, and with your homeowners association if you have one, before removing a tree."
+   }
+  ]
+ },
+ "pest-control": {
+  "heading": "Hiring a pest control company in Delray Beach: what to know",
+  "paras": [
+   "South Florida's warm, humid climate keeps pests active all year. Homeowners commonly deal with ants, roaches, mosquitoes, rodents and termites. Before you call, note what you are seeing, where and when, and whether you have pets or small children, since that affects which treatments make sense. Ask whether a company is quoting a one-time service or a recurring plan, and what each visit includes.",
+   "Pest control in Florida is regulated by the Florida Department of Agriculture and Consumer Services (FDACS), which licenses pest control businesses. Ask for the company's license number and look it up on the FDACS website. For termite work, get the inspection findings, the treatment plan and any warranty or bond in writing, including what the renewal costs each year."
+  ],
+  "faqs": [
+   {
+    "q": "Who regulates pest control companies in Florida?",
+    "a": "The Florida Department of Agriculture and Consumer Services (FDACS) licenses and regulates pest control businesses. You can look up a company on its website."
+   },
+   {
+    "q": "Should I get a termite inspection before buying a home?",
+    "a": "Yes. A termite inspection is worth scheduling before you buy, and the inspector should give you written findings."
+   }
+  ]
+ },
+ "landscaping": {
+  "heading": "Hiring a landscaper in Delray Beach: what to know",
+  "paras": [
+   "Lawns and plants grow nearly year-round in South Florida, so most landscaping companies here offer ongoing maintenance as well as design and installation. Be clear about what you need: mowing and trimming, irrigation repair, new plantings or a full redesign. Ask what a maintenance visit includes and how often the crew comes in the rainy season and in the cooler months.",
+   "Get an itemized written quote for installation projects, including plant sizes, and ask about any warranty on plants. If you live in a community with a homeowners association, check its landscaping rules before making major changes. Local governments in Florida may limit lawn watering days or fertilizer use at certain times of year, so ask your landscaper how they follow the current rules."
+  ],
+  "faqs": [
+   {
+    "q": "How often does a lawn need mowing in Delray Beach?",
+    "a": "Grass grows fastest in the warm, rainy months, so many services mow more often in summer than in winter. Ask each company about its schedule."
+   },
+   {
+    "q": "Do I need HOA approval for landscaping changes?",
+    "a": "Many communities require approval for major changes. Check your association's rules before you start."
+   }
+  ]
+ },
+ "painters": {
+  "heading": "Hiring a house painter in Delray Beach: what to know",
+  "paras": [
+   "Strong sun, humidity and salt air are hard on exterior paint in Delray Beach, so preparation and paint quality matter as much as the color. A good painter will pressure clean, repair stucco cracks, seal and prime before painting. Ask each company to describe its prep work step by step.",
+   "Get a written quote that lists the prep work, the number of coats and the brand and line of paint, and ask about the warranty. Confirm the company carries liability insurance and workers' compensation. If you live in a community with a homeowners association, check the approved color list before you choose exterior colors."
+  ],
+  "faqs": [
+   {
+    "q": "How long does exterior paint last in South Florida?",
+    "a": "It depends on the surface, the prep work and the paint. Ask your painter what to expect for your home and what the warranty covers."
+   },
+   {
+    "q": "What should a painting quote include?",
+    "a": "Prep work, repairs, the number of coats, the brand and line of paint, the timeline and the warranty."
+   }
+  ]
+ },
+ "handymen": {
+  "heading": "Hiring a handyman in Delray Beach: what to know",
+  "paras": [
+   "A handyman is a good fit for small repairs and odd jobs: hanging doors and shelves, patching drywall, replacing hardware, minor carpentry and similar work. Bundle several small jobs into one visit to save on trip charges, and ask whether the company charges by the hour or by the job.",
+   "Know where the line is. In Florida, work such as roofing, air conditioning, plumbing and electrical must be done by a contractor licensed through the Florida Department of Business and Professional Regulation (DBPR), and those jobs typically need a permit. For that kind of work, hire the licensed trade and verify the license at myfloridalicense.com. For any job, get a written estimate and confirm the company is insured."
+  ],
+  "faqs": [
+   {
+    "q": "What jobs can a handyman do in Florida?",
+    "a": "Small repairs and maintenance. Roofing, air conditioning, plumbing and electrical work must be done by a state-licensed contractor."
+   },
+   {
+    "q": "How do handymen charge?",
+    "a": "Some charge by the hour and others by the job. Ask about minimums and trip charges before you book."
+   }
+  ]
+ },
+ "house-cleaning": {
+  "heading": "Hiring a house cleaning service in Delray Beach: what to know",
+  "paras": [
+   "House cleaning services usually offer recurring visits, one-time deep cleans and move-in or move-out cleans. Most start with a deep clean and then switch to a regular schedule. Be specific about what you want included, such as inside the oven, inside the refrigerator, windows or laundry.",
+   "Ask whether cleaners are employees or independent contractors, whether the company is insured and bonded, who brings the supplies and what happens if something is damaged. Seasonal residents can also ask about opening and closing cleans at the start and end of the season."
+  ],
+  "faqs": [
+   {
+    "q": "What does a deep clean include?",
+    "a": "It varies by company. Ask for a written checklist so you can compare services."
+   },
+   {
+    "q": "Should a cleaning service be insured?",
+    "a": "Yes. Ask whether the company carries liability insurance and whether it is bonded."
+   }
+  ]
+ },
+ "movers": {
+  "heading": "Choosing a moving company in Delray Beach: what to know",
+  "paras": [
+   "Whether you are moving across town or out of state, the first thing to check is who regulates your mover. For moves within Florida, household movers must register with the Florida Department of Agriculture and Consumer Services (FDACS), and you can look up a mover on the FDACS website. For moves that cross state lines, the Federal Motor Carrier Safety Administration oversees movers, and you can search a company by name or USDOT number.",
+   "Get written estimates from more than one company, and ask whether each quote is binding or an estimate that can change. Ask what is included, such as packing, stairs, long carries and storage, and how the company handles claims for damage. Condo and gated communities often have rules about move times, elevators and certificates of insurance, so check with your building first. Be careful with any mover that asks for a large cash deposit."
+  ],
+  "faqs": [
+   {
+    "q": "Who regulates moving companies in Florida?",
+    "a": "Movers that handle moves within Florida must register with the Florida Department of Agriculture and Consumer Services (FDACS). Interstate movers are overseen by the Federal Motor Carrier Safety Administration."
+   },
+   {
+    "q": "How far ahead should I book movers?",
+    "a": "Book as early as you can, especially for end-of-month dates and the busy winter and summer seasons."
+   }
+  ]
+ },
+ "auto-body": {
+  "heading": "Choosing an auto body shop in Delray Beach: what to know",
+  "paras": [
+   "After a collision, you will be dealing with a body shop and an insurance company at the same time. Ask the shop how it works with insurers, whether it uses original manufacturer or aftermarket parts, how long the repair should take and what warranty it gives on paint and repairs.",
+   "Motor vehicle repair shops in Florida, including body shops, must register with the Florida Department of Agriculture and Consumer Services (FDACS), and you can look up a shop on the FDACS website. Get a written estimate before work begins, ask to be called before any extra work is done, and look the car over in daylight before you sign off on the repair."
+  ],
+  "faqs": [
+   {
+    "q": "Are body shops regulated in Florida?",
+    "a": "Yes. Motor vehicle repair shops must register with the Florida Department of Agriculture and Consumer Services (FDACS) under the Florida Motor Vehicle Repair Act."
+   },
+   {
+    "q": "Should I get more than one estimate?",
+    "a": "It is a good idea for larger repairs. Compare the parts, the labor and the warranty, not just the total."
+   }
+  ]
+ },
+ "real-estate-agents": {
+  "heading": "Choosing a real estate agent in Delray Beach: what to know",
+  "paras": [
+   "Delray Beach real estate covers a lot of ground: condos and townhomes near Atlantic Avenue, homes near the beach and the Intracoastal Waterway, historic neighborhoods near downtown and gated and 55+ communities out west. Look for an agent who works regularly in the kind of property and the part of town you want, and ask for recent sales they have handled there.",
+   "Real estate sales associates and brokers in Florida are licensed through the Florida Department of Business and Professional Regulation (DBPR) and the Florida Real Estate Commission, and you can verify a license at myfloridalicense.com. Ask how the agent is paid, what the listing or buyer agreement commits you to and how long it lasts. For condos and homes in associations, ask early about monthly fees, special assessments, rental rules and insurance, since they affect what you can afford."
+  ],
+  "faqs": [
+   {
+    "q": "How do I verify a real estate license in Florida?",
+    "a": "Use the Verify a License tool at myfloridalicense.com, the website of the Florida Department of Business and Professional Regulation."
+   },
+   {
+    "q": "What should I ask about a condo or HOA before buying?",
+    "a": "Ask about monthly fees, special assessments, reserves, rental and pet rules and insurance requirements."
+   }
+  ]
+ },
+ "accountants": {
+  "heading": "Choosing a CPA in Delray Beach: what to know",
+  "paras": [
+   "The right accountant depends on your situation. A retiree with investment income, a seasonal resident who files in two states and a small business owner with payroll all need different things. Ask whether the firm regularly handles returns like yours, who actually prepares the work and how questions are handled outside of tax season.",
+   "Certified public accountants in Florida are licensed through the Florida Department of Business and Professional Regulation (DBPR), and you can verify a license at myfloridalicense.com. Ask how fees are set, whether by the hour or by the return, and get the scope of work in an engagement letter. Calendars fill quickly before tax deadlines, so reach out early."
+  ],
+  "faqs": [
+   {
+    "q": "How do I check a CPA's license in Florida?",
+    "a": "Search the CPA or firm with the Verify a License tool at myfloridalicense.com."
+   },
+   {
+    "q": "When should I contact a CPA for tax season?",
+    "a": "As early as you can. Many firms stop taking new clients as the filing deadline gets close."
+   }
+  ]
+ },
+ "financial-advisors": {
+  "heading": "Choosing a financial advisor in Delray Beach: what to know",
+  "paras": [
+   "Start by asking two questions: are you a fiduciary at all times, and how are you paid? Advisors may charge a percentage of assets, a flat or hourly fee, commissions on products or a mix. None is automatically wrong, but you should understand the incentives before you hand over your savings.",
+   "Check the advisor's background yourself. FINRA's BrokerCheck and the SEC's Investment Adviser Public Disclosure site are free tools that show licenses, employment history and any customer complaints or regulatory actions. Ask for the firm's Form ADV, which describes its services, fees and conflicts of interest, and be wary of anyone who promises guaranteed returns."
+  ],
+  "faqs": [
+   {
+    "q": "How do I check a financial advisor's background?",
+    "a": "Use FINRA BrokerCheck or the SEC's Investment Adviser Public Disclosure website. Both are free and show licenses, history and any disclosures."
+   },
+   {
+    "q": "What does fiduciary mean?",
+    "a": "A fiduciary is required to act in your best interest. Ask an advisor whether they act as a fiduciary at all times, and get the answer in writing."
+   }
+  ]
+ },
+ "law-firms": {
+  "heading": "Choosing a law firm in Delray Beach: what to know",
+  "paras": [
+   "Most people look for a lawyer at a stressful moment, so slow down long enough to find someone who handles your kind of matter every day, whether that is estate planning, family law, a personal injury claim or a business issue. Many firms offer an initial consultation. Ask what it costs, who will actually handle your case and how often you will get updates.",
+   "Lawyers who practice in Florida must be members of The Florida Bar. Its website has a Find a Lawyer search where you can confirm that an attorney is eligible to practice, and it publishes information about lawyer discipline. Get the fee arrangement in writing, whether it is hourly, a flat fee or a contingency fee, and ask what costs are billed on top."
+  ],
+  "faqs": [
+   {
+    "q": "How do I check a lawyer's standing in Florida?",
+    "a": "Use the Find a Lawyer search on The Florida Bar's website to confirm that an attorney is a member and eligible to practice."
+   },
+   {
+    "q": "What is a contingency fee?",
+    "a": "A fee paid only if you recover money, taken as a percentage of the recovery. It is common in personal injury cases. Get the terms in writing."
+   }
+  ]
+ },
+ "insurance-agents": {
+  "heading": "Choosing an insurance agent in Delray Beach: what to know",
+  "paras": [
+   "Home insurance in South Florida is more complicated than in most places because of hurricane risk. A local agent can explain how windstorm coverage and hurricane deductibles work, and why flood insurance is a separate policy that standard homeowners policies do not include. Ask an agent to walk you through what is and is not covered before a storm is on the way.",
+   "Independent agents can quote several insurance companies, while captive agents represent one. Either way, insurance agents in Florida must be licensed by the Florida Department of Financial Services, which has a free online Licensee Search. Review your coverage every year, and ask whether wind mitigation features on your home could lower your premium."
+  ],
+  "faqs": [
+   {
+    "q": "How do I verify an insurance agent in Florida?",
+    "a": "Use the Licensee Search on the Florida Department of Financial Services website. It shows an agent's licenses and the insurance companies they are appointed to represent."
+   },
+   {
+    "q": "Does homeowners insurance cover flooding?",
+    "a": "Standard homeowners policies generally do not cover flood damage. Flood insurance is a separate policy, so ask your agent about it."
+   }
+  ]
+ },
+ "hair-salons": {
+  "heading": "Choosing a hair salon in Delray Beach: what to know",
+  "paras": [
+   "A good salon visit starts with a good consultation. Bring photos, be honest about your hair history, including box color and past treatments, and ask the stylist what is realistic in one visit. Humidity is a fact of life here, so ask about cuts, color and smoothing treatments that hold up in South Florida weather.",
+   "Ask whether prices vary by stylist level, what a color correction or extensions will cost before the work starts and what the salon's policy is if you are not happy. Cosmetologists and salons in Florida are licensed through the Florida Department of Business and Professional Regulation (DBPR). Book color appointments a week or two ahead, and earlier before holidays and during the winter season."
+  ],
+  "faqs": [
+   {
+    "q": "How far ahead should I book a color appointment?",
+    "a": "A week or two is typical, and longer before holidays and in the busy winter season."
+   },
+   {
+    "q": "Are hair salons licensed in Florida?",
+    "a": "Yes. Cosmetologists and salons are licensed through the Florida Department of Business and Professional Regulation."
+   }
+  ]
+ },
+ "barbershops": {
+  "heading": "Choosing a barbershop in Delray Beach: what to know",
+  "paras": [
+   "Barbershops in Delray Beach range from classic walk-in shops to appointment-only studios. If you find a barber you like, book ahead, because the best chairs fill up, especially on Saturday mornings. Bring a photo of the cut you want and tell the barber how you usually style it.",
+   "Ask what the price includes, since beard trims, hot towel shaves and line-ups are often extra. Barbers and barbershops in Florida are licensed through the Florida Department of Business and Professional Regulation (DBPR)."
+  ],
+  "faqs": [
+   {
+    "q": "Do barbershops in Delray Beach take walk-ins?",
+    "a": "Some do, but many barbers now book online. Check the shop's listing or website."
+   },
+   {
+    "q": "Are barbers licensed in Florida?",
+    "a": "Yes. Barbers and barbershops are licensed through the Florida Department of Business and Professional Regulation."
+   }
+  ]
+ },
+ "nail-salons": {
+  "heading": "Choosing a nail salon in Delray Beach: what to know",
+  "paras": [
+   "Cleanliness is the first thing to look for in a nail salon. Tools should be cleaned and disinfected between clients, pedicure tubs should be cleaned after each use, and it is fine to ask how the salon does it. If something does not look clean, go elsewhere.",
+   "Ask about prices for gel, dip and nail art before you start, and whether removal of your old set is included. Walk-ins are easiest on weekday mornings, while weekends and the days before holidays book up. Nail salons in Florida are licensed through the Florida Department of Business and Professional Regulation (DBPR)."
+  ],
+  "faqs": [
+   {
+    "q": "How can I tell if a nail salon is clean?",
+    "a": "Look for tools that are disinfected between clients and pedicure tubs that are cleaned after each use, and ask the salon about its process."
+   },
+   {
+    "q": "When is the best time for a walk-in appointment?",
+    "a": "Weekday mornings are usually the quietest. Book ahead for weekends and before holidays."
+   }
+  ]
+ },
+ "hotels": {
+  "heading": "Choosing a hotel in Delray Beach: what to know",
+  "paras": [
+   "Where you stay in Delray Beach depends on what you came for. Hotels on the beach side put you steps from the sand and the east end of Atlantic Avenue. Hotels on and near the Avenue and in Pineapple Grove put restaurants, shops and galleries within walking distance. Hotels along Federal Highway and near I-95 are a short drive or ride from both.",
+   "Winter and spring are popular times to visit, and big event weekends such as the Delray Affair can fill rooms downtown, so book early. Before you reserve, ask about resort fees, whether parking is free, paid or valet only, and the cancellation policy. If you plan to spend your time on the Avenue, a hotel within walking distance means you will not need to find parking at dinner."
+  ],
+  "faqs": [
+   {
+    "q": "What is the best area to stay in Delray Beach?",
+    "a": "Stay beachside for the ocean, or near Atlantic Avenue and Pineapple Grove for restaurants and shops within walking distance. Both areas are close to each other."
+   },
+   {
+    "q": "Do Delray Beach hotels charge for parking?",
+    "a": "Policies vary by hotel. Ask whether parking is free, paid or valet only, and whether there is a resort fee, before you book."
+   }
+  ]
+ },
+ "wedding-venues": {
+  "heading": "Choosing a wedding or event venue in Delray Beach: what to know",
+  "paras": [
+   "Delray Beach offers a wide mix of event spaces, from oceanfront hotels and historic properties to gardens, restaurants and private rooms. Start with your guest count, date and budget, then ask each venue what is included: tables and chairs, linens, staff, setup and cleanup time, and how many hours you have the space.",
+   "Ask whether the venue requires its own caterer and bar service or allows outside vendors, and whether there are noise limits or end times. For outdoor ceremonies, ask about the rain plan and the backup space. Summer and fall fall within hurricane season, so ask how the venue handles weather-related changes, and consider event insurance. Popular dates in the cooler months book early."
+  ],
+  "faqs": [
+   {
+    "q": "How far ahead should I book a wedding venue?",
+    "a": "Popular dates, especially in the cooler months, can book a year or more ahead. Start as early as you can."
+   },
+   {
+    "q": "What should I ask about an outdoor wedding in Florida?",
+    "a": "Ask about the rain plan, shade and cooling for guests, and how the venue handles storms during hurricane season, which runs from June 1 through November 30."
+   }
+  ]
+ }
+}
