@@ -12,7 +12,7 @@ The local guide to Delray Beach, Florida: restaurants, things to do, events, new
   - `src/data/events.json` events calendar (empty at launch; the events page invites submissions)
   - `src/data/posts.json` + `src/content/blog/<slug>.html` blog posts (empty at launch; the blog and homepage show a "guides are on the way" state)
   - `src/assets/` styles, scripts and `config.js` (form endpoint and GA4 ID, both empty for now; forms fall back to email)
-- **Submissions**: forms fall back to a pre-filled email to hello@delraylist.com until a Google Apps Script endpoint is set in `config.js`. The receiver script is in `tools/apps-script.gs` (set `SHEET_ID` first), and the published-sheet settings are `SHEET_BASE` and `SHEET_GIDS` near the top of `scripts/build.mjs`.
+- **Submissions**: forms post to the "City Directory Forms" Google Apps Script (`tools/apps-script.gs`, URL in `src/assets/config.js`), which saves to this site's private Google Sheet. The build reads approved rows from the same URL (`SHEET_API` in `scripts/build.mjs`) and keeps the last good copy in `src/data/sheet-cache/`.
 - **Payments**: the Stripe payment links are the `STRIPE_FEATURED_MONTHLY`, `STRIPE_FEATURED_LIFETIME` and `STRIPE_JOB_POST` constants at the top of `scripts/build.mjs`. While a constant is empty, its buttons go to the contact page instead.
 - **GitHub Action** (`.github/workflows/build.yml`) rebuilds on every push and on a schedule.
 - **No ad network or sponsor slots** on this site by design.
