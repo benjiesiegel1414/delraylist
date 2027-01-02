@@ -555,5 +555,525 @@
 "Rainy or too-hot beach days",
 "Birthday parties, which they host"
 ]
+},
+"deck-84": {
+"h": "The one you can pull up to by boat",
+"ben": [
+"Plenty of Delray restaurants are near the water. Deck 84 is on it. It sits right at the Intracoastal on Atlantic Avenue, with a dock out front, so some of the lunch crowd shows up by boat.",
+"If I had family in town and one relaxed lunch to plan, this would be on the short list. Most seats have a view, nobody has to dress up, and the menu runs from sushi to burgers, so you're not negotiating.",
+"The timing I'd go for is a weekend around 2pm. Brunch is wrapping up, the music is starting, and you get the afternoon on the water without fighting for a dinner table."
+],
+"st": [
+[
+"Music in the afternoon, not at midnight",
+"Local musicians play Friday from 3pm and weekends from 2pm, until 5:30pm. That's a better schedule for anyone with kids."
+],
+[
+"There's a dog menu",
+"Not a bowl of water. An actual menu. I don't know who needed to hear that, but now you do."
+],
+[
+"The bridge is part of the show",
+"You're next to the Atlantic Avenue drawbridge, which goes up for boat traffic. It'll slow your drive and entertain your table."
+]
+],
+"glance": [
+[
+"Setting",
+"Right on the Intracoastal"
+],
+[
+"Arrive by",
+"Car, foot or boat"
+],
+[
+"Brunch",
+"Saturday and Sunday until 2pm"
+],
+[
+"Happy hour",
+"Weekdays at the bar, high tops and upper deck"
+],
+[
+"Good with",
+"Kids, dogs, big groups"
+]
+],
+"skip": [
+"You want a late dinner, since weeknights end at 8:30pm",
+"You're after something formal ([Le Colonial](le-colonial-delray-beach) is close by)"
+],
+"know": [
+[
+"Weather",
+"The best seats are outside. Ask about the covered ones if the sky looks iffy."
+],
+[
+"Parking",
+"This end of the Avenue fills up. Allow a few extra minutes, or walk over from a garage downtown."
+],
+[
+"Kitchen",
+"It stays open until closing, so you won't get turned away at 8."
+]
+],
+"check": [
+"Decide if you're there for music or for quiet",
+"Ask for a rail table",
+"Sunglasses",
+"Call ahead about dock space if you're coming by boat"
+],
+"pick": "Casual, on the water, with a dock",
+"alt": [
+[
+"caffe-luna-rosa",
+"Trade the Intracoastal for the ocean, a few blocks east"
+],
+[
+"bostons-on-the-beach",
+"Louder and beachier"
+],
+[
+"drift-kitchen-and-bar-delray",
+"Seafood at the Opal Grand, by the ocean"
+]
+],
+"faq": [
+[
+"Can you dock a boat at Deck 84?",
+"Yes, there's dock space for guests. Call (561) 665-8484 to check on room before you come."
+],
+[
+"Is Deck 84 dog friendly?",
+"Yes, it even has a menu for dogs. Ask for an outdoor table."
+],
+[
+"When is there live music at Deck 84?",
+"Fridays from 3pm and weekends from 2pm, ending at 5:30pm."
+]
+],
+"for": [
+"Visitors who want to see water while they eat",
+"Boat days",
+"A long weekend lunch"
+]
+},
+"delray-beach-greenmarket": {
+"h": "Saturday morning in Delray, 31 seasons running",
+"ben": [
+"If somebody asked me what to do in Delray on a Saturday morning, I'd say this before I'd say the beach. The beach will be there at noon. The good tomatoes won't.",
+"The city's redevelopment agency started it in 1996, and it's now in its 31st winter season. More than 60 food vendors set up at Old School Square with citrus, eggs, Florida beef, bread, plants and flowers, and there's live music every week.",
+"It's also a sneaky good way to see downtown. You're at Atlantic and Swinton, so you walk in for strawberries and end up having lunch on the Avenue."
+],
+"st": [
+[
+"It's an actual food market",
+"The focus is on things you eat or plant. If you've been let down by markets that are half phone cases, this is the other kind."
+],
+[
+"SNAP works here",
+"The market takes part in SNAP and Fresh Access Bucks, which stretches the budget on Florida produce."
+],
+[
+"There's a summer version",
+"A smaller one usually runs from the end of May through July, and it wraps up at 1pm."
+]
+],
+"glance": [
+[
+"This season",
+"October 24, 2026 to May 22, 2027"
+],
+[
+"Time",
+"Saturdays, 9am to 2pm"
+],
+[
+"No market on",
+"March 13 and April 10, 2027"
+],
+[
+"Cost",
+"Free to walk in"
+],
+[
+"Vendors",
+"More than 60 in winter"
+]
+],
+"skip": [
+"You'll be rolling in at 1:45",
+"You hate crowds in February"
+],
+"know": [
+[
+"Why those dates",
+"March 13 is the St. Patrick's Day festival and April 10 is Delray Affair. Both take over downtown."
+],
+[
+"Parking",
+"The Old School Square garage is next door. Before 10am it's easy."
+],
+[
+"Dogs",
+"Leashed dogs have been welcome."
+],
+[
+"Weather",
+"It's outdoors, so check the CRA's page if it's pouring."
+]
+],
+"check": [
+"Confirm there's a market this Saturday",
+"Bags, plus a cooler for meat and eggs",
+"Small bills and a card",
+"Be there by 10am",
+"Walk over to the free museum after"
+],
+"pick": "Local food, live music, no ticket",
+"alt": [
+[
+"cornell-art-museum",
+"Same campus, free, and opens at 10am on Saturdays"
+],
+[
+"the-modern-rose-delray-beach",
+"If you'd rather sit down for your coffee"
+],
+[
+"delray-municipal-beach",
+"A straight shot down Atlantic when you're done"
+]
+],
+"hoursNote": "Saturdays only, October through May. The short summer market ends at 1pm.",
+"faq": [
+[
+"Is the Delray Beach GreenMarket open every Saturday?",
+"Almost. In the 2026-27 winter season it runs from October 24 to May 22, with no market on March 13 or April 10 because of downtown festivals."
+],
+[
+"Where is the Delray GreenMarket?",
+"At Old School Square, at the corner of Atlantic and Swinton avenues in downtown Delray Beach."
+],
+[
+"Is there a summer GreenMarket in Delray Beach?",
+"Yes. In 2026 it ran Saturdays from May 30 through July 25, 9am to 1pm."
+]
+],
+"for": [
+"Early risers and home cooks",
+"A cheap family morning",
+"Visitors who want to see the town being itself"
+]
+},
+"delray-beach-amphitheatre-old-school-square": {
+"h": "Downtown Delray's front lawn, with a stage on it",
+"ben": [
+"Every downtown wants a spot like this. Delray got one by not tearing down its old school.",
+"Old School Square is the original school campus at Atlantic and Swinton, and the amphitheatre is its outdoor stage. Around it you've got the [Cornell Art Museum](cornell-art-museum), the Crest Theatre, a vintage gym and an arts school. On Saturdays the lawn belongs to the [GreenMarket](delray-beach-greenmarket).",
+"So I wouldn't think of it as only a concert venue. Some of the nicest things here are free or close to it, and you can eat before or after without moving the car."
+],
+"st": [
+[
+"The calendar is all over the place, in a good way",
+"Concerts, car shows, wellness markets, holiday events. Check it monthly if you live nearby."
+],
+[
+"You're steps from everything",
+"Dinner on Atlantic, show on the lawn, ice cream on the walk back. That's a whole night with one parking spot."
+]
+],
+"glance": [
+[
+"Where",
+"Atlantic and Swinton avenues"
+],
+[
+"Type",
+"Outdoor, open lawn"
+],
+[
+"Same campus",
+"Cornell Art Museum, Crest Theatre, Vintage Gym"
+],
+[
+"Rentals",
+"Available for fundraisers and private events"
+],
+[
+"Parking",
+"Old School Square garage, one block north"
+]
+],
+"skip": [
+"Rain is likely and you didn't bring a poncho",
+"You want assigned plush seats every time"
+],
+"know": [
+[
+"Seating",
+"It changes by event. Some let you bring chairs or a blanket and some don't, so read the event page."
+],
+[
+"Tickets",
+"Free shows and ticketed shows both happen here. Buy through the official calendar."
+],
+[
+"Parking",
+"On show nights I'd come early, eat, and leave the car put."
+]
+],
+"check": [
+"Read the rules for your specific event",
+"Chair or blanket, if allowed",
+"Bug spray",
+"Book dinner for about two hours before"
+],
+"pick": "Outdoor shows in the middle of downtown",
+"alt": [
+[
+"delray-beach-playhouse",
+"Indoors, by the lake, one of the oldest community theaters in South Florida"
+],
+[
+"arts-warehouse",
+"Working artists' studios in Pineapple Grove"
+],
+[
+"boca-raton-museum-of-art",
+"A bigger museum day, down at Mizner Park"
+]
+],
+"faq": [
+[
+"Where do you park for Old School Square?",
+"The Old School Square garage is one block north of the campus. There's metered street parking downtown, too."
+],
+[
+"Are events at the Delray Beach Amphitheatre free?",
+"Some are and some need tickets. The Old School Square calendar shows which is which."
+],
+[
+"Can you bring chairs to the amphitheatre?",
+"For certain shows. The policy depends on the event, so check its page first."
+]
+],
+"for": [
+"A casual outdoor show",
+"Families who need room to wiggle",
+"Nights when you want dinner and music in one walk"
+]
+},
+"cornell-art-museum": {
+"h": "Free art in Delray's 1913 schoolhouse",
+"ben": [
+"I have a soft spot for a museum that doesn't ask for two hours and twenty-five bucks. This one is free, and you can see it properly in the time it takes your table to be ready.",
+"The building is the old Delray Elementary School from 1913. Instead of a permanent collection, it runs rotating shows, mostly Florida and regional artists, so there's a reason to come back in a few months.",
+"The one catch is the gap between shows. They close for a bit while they hang the next one, so check before you promise the kids."
+],
+"st": [
+[
+"The gift shop is the sleeper",
+"It sells original work by local artists, not just postcards. I'd look here for a present before I'd look in most stores on the Avenue."
+],
+[
+"Easy to stack with other things",
+"On a Saturday you could do the [GreenMarket](delray-beach-greenmarket), the museum and lunch without moving the car."
+]
+],
+"glance": [
+[
+"Admission",
+"Free, donations welcome"
+],
+[
+"Building",
+"Delray Elementary School, 1913"
+],
+[
+"What's inside",
+"Changing shows by Florida artists"
+],
+[
+"Time needed",
+"30 to 45 minutes"
+],
+[
+"Closed",
+"Monday and Tuesday"
+]
+],
+"skip": [
+"You're looking for famous old masters",
+"They're between exhibitions"
+],
+"know": [
+[
+"Hours",
+"It opens at noon on most days, and 10am on Saturday."
+],
+[
+"Parking",
+"The campus garage is a block up."
+],
+[
+"More on campus",
+"The Crest Theatre and the amphitheatre are right there."
+]
+],
+"check": [
+"Check what's showing",
+"Make sure it isn't an installation week",
+"Bring a few dollars for the donation box"
+],
+"pick": "Free, small, downtown",
+"alt": [
+[
+"arts-warehouse",
+"Meet working artists instead of looking at finished shows"
+],
+[
+"morikami-museum-and-japanese-gardens",
+"The big outing, with six gardens"
+],
+[
+"spady-cultural-heritage-museum",
+"Delray's Black history, a few blocks away"
+]
+],
+"faq": [
+[
+"Is the Cornell Art Museum free?",
+"Yes. Admission is free and donations are appreciated."
+],
+[
+"How old is the Cornell Art Museum building?",
+"It was built in 1913 as Delray Elementary School and was later restored as part of Old School Square."
+],
+[
+"Is the Cornell Art Museum open on Mondays?",
+"No, it's closed Monday and Tuesday. It can also close for short stretches between exhibitions."
+]
+],
+"for": [
+"Rainy hours and hot afternoons",
+"People who like finding new local artists",
+"Killing time before dinner"
+]
+},
+"delray-municipal-beach": {
+"h": "Two miles of sand at the end of the best street in town",
+"ben": [
+"What makes this beach different isn't the sand. It's that Atlantic Avenue runs straight into it. You can have coffee, swim, eat lunch and shop without ever getting back in the car, and very few Florida beaches can say that.",
+"It's about two miles long, and the city splits it up so swimmers, surfers, sailors and volleyball players aren't on top of each other. It also holds a Blue Flag, an international award for water quality, safety and how the place is run.",
+"My advice is to walk ten minutes north or south of the Avenue. My guess is most of the crowd drops its stuff right where the street ends."
+],
+"st": [
+[
+"Free beach wheelchairs",
+"Available at several lifeguard towers, along with an access mat over the sand and a covered pavilion. More beaches should do this."
+],
+[
+"You don't have to haul gear",
+"Chairs, umbrellas and cabanas can be rented right on the sand."
+],
+[
+"Sharks across the street",
+"The friendly kind. [Sandoway Discovery Center](sandoway-discovery-center) feeds theirs at 1pm, Tuesday through Sunday."
+]
+],
+"glance": [
+[
+"Length",
+"About two miles"
+],
+[
+"Entry",
+"Free"
+],
+[
+"Parking",
+"Metered on A1A and in city lots"
+],
+[
+"Lifeguards",
+"Yes, at the towers"
+],
+[
+"Dogs",
+"Not on the sand"
+],
+[
+"Award",
+"Blue Flag beach"
+]
+],
+"skip": [
+"You want to bring the dog",
+"You want total quiet on a Saturday in March ([Gulfstream Park](gulfstream-park) is smaller)"
+],
+"know": [
+[
+"Lots",
+"Sandoway, Anchor, Ingraham and [Atlantic Dunes](atlantic-dunes-park) parks all have them. Mid-morning on a weekend is already late."
+],
+[
+"Flags",
+"Look at the flag on the tower before you go in. Rip currents are common on this coast."
+],
+[
+"Sun",
+"There's no natural shade. Rent an umbrella or bring one."
+],
+[
+"Turtles",
+"Nesting season runs March through October. Leave marked nests alone."
+]
+],
+"check": [
+"Meter payment ready on your phone",
+"Water and sunscreen",
+"Umbrella or rental money",
+"Read the flag at the lifeguard tower",
+"Leave the dog at home"
+],
+"pick": "Town at one end, ocean at the other",
+"alt": [
+[
+"atlantic-dunes-park",
+"Same ocean, calmer, with a shaded dune walk"
+],
+[
+"anchor-park",
+"Handy parking on the south side"
+],
+[
+"gulfstream-park",
+"Smaller beach park with picnic space, just north"
+]
+],
+"faq": [
+[
+"Is Delray Beach's public beach free?",
+"Yes, the beach is free. You pay for metered parking along A1A or in the city lots."
+],
+[
+"Are dogs allowed on Delray Municipal Beach?",
+"No, not on the sand. Leashed pets can use the sidewalk and grass along A1A."
+],
+[
+"Can you rent chairs at Delray Beach?",
+"Yes. Chairs, umbrellas and cabanas are rented on the sand."
+],
+[
+"Does Delray Beach have beach wheelchairs?",
+"Yes, they're free at several lifeguard towers."
+]
+],
+"for": [
+"Beach and lunch in one trip",
+"Families who want lifeguards",
+"Anyone using a wheelchair or walker"
+]
 }
 }
