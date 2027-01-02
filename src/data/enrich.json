@@ -1075,5 +1075,695 @@
 "Families who want lifeguards",
 "Anyone using a wheelchair or walker"
 ]
+},
+"50-ocean": {
+"h": "Ocean view upstairs, party downstairs",
+"ben": [
+"Here's the quirk with 50 Ocean: it shares a building with [Boston's on the Beach](bostons-on-the-beach). Downstairs is bar stools and live music. Upstairs is lobster bisque and a proper dinner. Same view, two completely different nights.",
+"I'd lean toward brunch here if you can swing it. The ocean is right across A1A, and you can't see it nearly as well at 8pm in January."
+],
+"st": [
+[
+"Weekday happy hour with a view",
+"4pm to 6pm in the bar and lounge. For the price of one drink you get the best seat on the block."
+],
+[
+"Good holiday plan",
+"They do set menus for Thanksgiving, Christmas and Mother's Day. Those are the days when everyone suddenly wants an ocean table, so book way out."
+]
+],
+"glance": [
+[
+"Level",
+"Second floor, across from the public beach"
+],
+[
+"Food",
+"Seafood-leaning American"
+],
+[
+"Brunch",
+"Saturday and Sunday, 11am to 3pm"
+],
+[
+"Dinner",
+"From 5pm, with the bar open earlier on weekdays"
+],
+[
+"Groups",
+"Private dining room"
+]
+],
+"skip": [
+"You're in a wet swimsuit, in which case go downstairs",
+"You want the lively end of Atlantic Avenue"
+],
+"know": [
+[
+"Window tables",
+"Ask for one when you book. They can't all face the water."
+],
+[
+"Parking",
+"Metered along A1A, and beach crowds use the same spots. Come early on weekends."
+],
+[
+"The gap",
+"On weekends the kitchen pauses between brunch and dinner, from 3pm to 4pm."
+]
+],
+"check": [
+"Ask for a window",
+"Check sunset isn't the plan, since the ocean faces east",
+"Meter app loaded"
+],
+"pick": "The calm, sit-down version of the beachfront",
+"alt": [
+[
+"bostons-on-the-beach",
+"Same building, louder, more of a beach bar"
+],
+[
+"caffe-luna-rosa",
+"Italian by the beach, and it does breakfast too"
+],
+[
+"drift-kitchen-and-bar-delray",
+"Seafood inside the Opal Grand"
+]
+],
+"faq": [
+[
+"Is 50 Ocean the same as Boston's on the Beach?",
+"They share a building, but they're different restaurants. 50 Ocean is upstairs and more of a sit-down dinner place."
+],
+[
+"Does 50 Ocean have an ocean view?",
+"Yes, it's on the second floor across A1A from the public beach. Ask for a window table."
+]
+],
+"for": [
+"Parents visiting from up north",
+"Brunch before the beach",
+"A dinner that feels like vacation"
+]
+},
+"akira-back": {
+"h": "Tuna pizza, wagyu tacos and a hotel lobby worth seeing",
+"ben": [
+"I'm usually suspicious of hotel restaurants. This one has a reason to exist on its own. It's named after the chef, who mixes Japanese cooking with his Korean background, and it sits inside The Ray in Pineapple Grove.",
+"The dish everyone names is the AB tuna pizza with truffle oil. It sounds like a gimmick, and it's also the thing I'd order first."
+],
+"st": [
+[
+"It's a sharing menu",
+"Hot plates, cold plates, rolls. Two people can do four or five things. A table of six can go through the whole first page."
+],
+[
+"Every night of the week",
+"Useful in Delray, where some of the better kitchens go dark on Monday."
+]
+],
+"glance": [
+[
+"Inside",
+"The Ray Hotel"
+],
+[
+"Style",
+"Modern Japanese with Korean touches"
+],
+[
+"Order first",
+"AB tuna pizza"
+],
+[
+"Also known for",
+"Wagyu tacos, rock shrimp, miso black cod"
+],
+[
+"Price",
+"$$$$"
+],
+[
+"Last seating",
+"30 minutes before close"
+]
+],
+"skip": [
+"You want a neighborhood sushi spot at neighborhood prices ([Ziree](ziree-thai-and-sushi) or [Yama](yama-japanese-restaurant))",
+"Nobody at the table likes raw fish"
+],
+"know": [
+[
+"Walk-ins",
+"They take them, but for a weekend I'd reserve."
+],
+[
+"Budget",
+"Small plates add up quietly. Decide on a number before you start."
+],
+[
+"Events",
+"Set menus are available for private parties."
+]
+],
+"check": [
+"Reserve for Friday or Saturday",
+"Agree that everything's shared",
+"Look around the hotel before you sit"
+],
+"pick": "Chef-name Japanese, dressy, pricey",
+"alt": [
+[
+"taki-omakase-delray",
+"Let the chef choose everything"
+],
+[
+"roka-hula",
+"Modern Asian on Atlantic Avenue"
+],
+[
+"kapow-noodle-bar-delray",
+"More casual Asian small plates, plus private karaoke rooms"
+]
+],
+"faq": [
+[
+"What hotel is Akira Back in?",
+"The Ray Hotel, at 233 NE 2nd Ave in Pineapple Grove."
+],
+[
+"What is Akira Back known for?",
+"The AB tuna pizza with truffle oil, along with wagyu tacos, rock shrimp and miso black cod."
+]
+],
+"for": [
+"A splurge dinner",
+"People who get bored eating one thing"
+]
+},
+"alma-delray-beach": {
+"h": "Small room, big swings, a lounge next door",
+"ben": [
+"Alma is the one I'd send somebody to when they say they're tired of Atlantic Avenue. It's a few blocks up in Pineapple Grove, it's small, and chef Coton Stine, who co-founded it, pulls ideas from all over the map.",
+"There's a sister restaurant in Wynwood, which gives you a hint about the mood. A bit more Miami than Delray."
+],
+"st": [
+[
+"Two ways in",
+"The dining room is the full evening. Next Door by Alma is the tapas and cocktail lounge, for when you just want a bite and a good drink."
+],
+[
+"An early deal",
+"Happy hour runs 5pm to 6:30pm, Tuesday through Friday. At a $$$$ place, that's worth knowing."
+]
+],
+"glance": [
+[
+"Chef",
+"Coton Stine, co-founder"
+],
+[
+"Style",
+"Modern American, made for sharing"
+],
+[
+"Sister restaurant",
+"Wynwood, Miami"
+],
+[
+"Price",
+"$$$$"
+],
+[
+"Meals",
+"Dinner only"
+]
+],
+"skip": [
+"You're bringing eight people without calling first"
+],
+"know": [
+[
+"Check the day",
+"Their open nights have shifted before. Confirm when you book."
+],
+[
+"Table",
+"It's a small dining room, so weekends go early."
+]
+],
+"check": [
+"Confirm they're open that night",
+"Book, or plan on the lounge",
+"Get there by 6 for happy hour"
+],
+"pick": "Chef-run and adventurous",
+"alt": [
+[
+"the-grove-delray-beach",
+"Another small Pineapple Grove kitchen, with a serious wine list"
+],
+[
+"brule-gastro-kitchen",
+"A bit more relaxed, same neighborhood"
+]
+],
+"faq": [
+[
+"What is Next Door by Alma?",
+"It's the tapas and cocktail lounge connected to the restaurant."
+],
+[
+"Does Alma have a happy hour?",
+"Yes, Tuesday through Friday from 5pm to 6:30pm."
+]
+],
+"for": [
+"Date night",
+"People who read menus for fun"
+]
+},
+"amar-mediterranean-kitchen-and-bar": {
+"h": "They call it Habibi Hour, and it's every day they're open",
+"ben": [
+"Lebanese food might be the easiest group dinner there is. Cover the table in mezze, tear some bread, and the vegetarian and the steak guy are both happy. Amar does that with a nicer room than you'd expect off Federal.",
+"My plan would be to get there before 6pm. Habibi Hour takes half off a list of mezze, cocktails and wine, and in the dining room it ends at 6. At the bar it goes to 7."
+],
+"st": [
+[
+"Belly dancing on weekends",
+"Friday and Saturday nights. Fun for a birthday. If you wanted a quiet talk, pick a Thursday."
+],
+[
+"Wednesday wine",
+"Half-price bottles. Pair that with the early hour and it's one of the better midweek deals downtown."
+]
+],
+"glance": [
+[
+"Food",
+"Lebanese and Mediterranean"
+],
+[
+"Share",
+"Hot and cold mezze, kebabs, grilled meats"
+],
+[
+"Vegan and vegetarian",
+"Lots of it"
+],
+[
+"Show nights",
+"Friday and Saturday"
+],
+[
+"Closed",
+"Tuesday"
+]
+],
+"skip": [
+"It's Tuesday",
+"You want a big plate that's all yours"
+],
+"know": [
+[
+"Booking",
+"For the dancing nights, reserve."
+],
+[
+"Ordering",
+"Start with three or four mezze for two people, then see."
+]
+],
+"check": [
+"Arrive before 6pm for dining room deals",
+"Wednesday if you're wine people",
+"Ask what time the dancing starts"
+],
+"pick": "Lebanese mezze with a show on weekends",
+"alt": [
+[
+"lefkes-estiatorio-delray-beach",
+"Greek instead, also downtown"
+],
+[
+"olio-bistro-delray",
+"Smaller Mediterranean bistro"
+],
+[
+"josephs-wine-bar-and-cafe",
+"Family-owned, quiet, with a cellar of 2,000-plus bottles"
+]
+],
+"faq": [
+[
+"When is happy hour at Amar?",
+"Habibi Hour is 4pm to 7pm at the bar and 4pm to 6pm in the dining room, on days they're open."
+],
+[
+"When are the belly dancers at Amar?",
+"Friday and Saturday nights."
+]
+],
+"for": [
+"Groups with mixed diets",
+"Birthdays",
+"Early eaters"
+]
+},
+"avalon-beach-house": {
+"h": "Brunch at 3pm, a real kitchen after midnight",
+"ben": [
+"Most of downtown Delray starts putting chairs up around ten. Avalon keeps going until 2am, every night, with the kitchen running late. That alone earns it a spot in your phone.",
+"The style is surf shack, but on the Avenue. It starts the day as a brunch place and ends it with a DJ, so what you think of it depends completely on what time you walked in."
+],
+"st": [
+[
+"Brunch every single day",
+"Until 3:30pm. Not just weekends. If you're on vacation, or you work strange hours, that's a gift."
+],
+[
+"After the show",
+"When a show at [the amphitheatre](delray-beach-amphitheatre-old-school-square) lets out and you're hungry, your list is short. This is on it."
+]
+],
+"glance": [
+[
+"Hours",
+"10am to 2am, seven days"
+],
+[
+"Brunch",
+"Daily until 3:30pm"
+],
+[
+"Food",
+"Share plates, grilled meats, local seafood"
+],
+[
+"Later on",
+"DJ lounge"
+],
+[
+"Where",
+"Atlantic Avenue, suite 220"
+]
+],
+"skip": [
+"You want a calm dinner at 10pm"
+],
+"know": [
+[
+"Noise",
+"It builds through the evening. Early dinner is a different room."
+],
+[
+"Finding it",
+"The address is 110 E Atlantic, suite 220, so look for the sign rather than a storefront on the sidewalk."
+]
+],
+"check": [
+"Decide: brunch, dinner or late night",
+"Ride home sorted if it's the late one"
+],
+"pick": "Open when nothing else is",
+"alt": [
+[
+"johnnie-browns",
+"Live music and a bar crowd"
+],
+[
+"lulus-cafe-and-cocktails",
+"Cafe by day, cocktails later, in Pineapple Grove"
+],
+[
+"tin-roof-delray-beach",
+"If the music is the whole point"
+]
+],
+"faq": [
+[
+"How late is the kitchen open at Avalon Beach House?",
+"The restaurant is open until 2am every day and keeps its kitchen going late. Call (561) 593-2500 if you're coming near closing."
+],
+[
+"Does Avalon serve brunch on weekdays?",
+"Yes, brunch is daily until 3:30pm."
+]
+],
+"for": [
+"Night owls",
+"Late brunch people",
+"Groups who might stay for drinks"
+]
+},
+"bamboo-fire-cafe": {
+"h": "Guyanese home cooking, Delray address",
+"ben": [
+"Ask me for somewhere that could only be that one place and I'd say Bamboo Fire. It's family run, it's been here about 17 years, and the recipes go back to Berbice, the part of Guyana where Beverly Jacobs grew up.",
+"If Caribbean food means jerk chicken to you, they've got it. But Guyanese cooking has a big Indian influence, so there's roti and curry goat right next to the oxtail. Order across both sides."
+],
+"st": [
+[
+"What I'd put on the table",
+"Oxtail, curry goat, and extra roti to clean up with."
+],
+[
+"Seventeen years",
+"In a downtown where leases turn over constantly, a small family place lasting that long tells you something."
+]
+],
+"glance": [
+[
+"Roots",
+"Berbice, Guyana"
+],
+[
+"Must-orders",
+"Oxtail, curry goat, roti, jerk chicken"
+],
+[
+"Run by",
+"The Jacobs family"
+],
+[
+"Open",
+"Wednesday to Sunday"
+],
+[
+"Early day",
+"Sunday starts at 2:30pm"
+]
+],
+"skip": [
+"It's Monday or Tuesday",
+"You're in a rush, because this isn't fast food"
+],
+"know": [
+[
+"Takeout",
+"Call ahead. (561) 749-0973."
+],
+[
+"Heat",
+"Ask how hot before you commit. Jerk and pepper sauce aren't shy."
+]
+],
+"check": [
+"Wednesday through Sunday only",
+"Ask what's run out before you get attached",
+"Extra roti"
+],
+"pick": "A family's own cooking, nothing else like it here",
+"alt": [
+[
+"colombian-coffee-house",
+"Another family taste of somewhere else"
+],
+[
+"tropical-smokehouse-delray",
+"Florida-style barbecue on West Atlantic"
+]
+],
+"faq": [
+[
+"What kind of food is Bamboo Fire Cafe?",
+"Caribbean, with Guyanese roots. The menu includes jerk chicken, oxtail, curry goat and roti."
+],
+[
+"What days is Bamboo Fire closed?",
+"Monday and Tuesday."
+]
+],
+"for": [
+"People who want flavor over decor",
+"Takeout night"
+]
+},
+"barcelona-wine-bar": {
+"h": "The new tapas bar where Atlantic meets Swinton",
+"ben": [
+"Barcelona opened in January 2026 at Sundy Village, and it did two things at once. It gave the west side of Swinton a real reason to cross the street, and it gave Delray a Spanish wine list bigger than most people will ever finish.",
+"Yes, it's a group with restaurants in other cities. I don't hold that against it, because tapas is a format that works. Small plates, a glass of something you've never heard of, repeat."
+],
+"st": [
+[
+"Monday is the night",
+"Half-price bottles of wine. If you've ever wanted to try something a little too expensive, that's the time."
+],
+[
+"Afternoons are covered",
+"Happy hour is 3pm to 6pm on weekdays, which is rare around here."
+],
+[
+"Paella takes patience",
+"It's made to share, so order it when you sit down and snack in the meantime."
+]
+],
+"glance": [
+[
+"Opened",
+"January 17, 2026"
+],
+[
+"Chef",
+"Emilio Garcia"
+],
+[
+"Happy hour",
+"Weekdays, 3pm to 6pm"
+],
+[
+"Brunch",
+"Weekends, 11:30am to 3pm"
+],
+[
+"Late",
+"Until 2am Friday and Saturday"
+]
+],
+"skip": [
+"You want an entree and a side, done"
+],
+"know": [
+[
+"Tables",
+"Reservations are smart, but the bar takes walk-ins."
+],
+[
+"Location",
+"22 W Atlantic, in Sundy Village. Old School Square's garage is close."
+]
+],
+"check": [
+"Monday for bottles",
+"Paella order in early",
+"Ask for a wine by the glass you can't pronounce"
+],
+"pick": "The wine list, and it's open late",
+"alt": [
+[
+"papas-tapas-delray-beach",
+"Smaller, independent Spanish spot in Pineapple Grove"
+],
+[
+"the-wine-room-kitchen-and-bar-delray",
+"Pour-your-own wine on the Avenue"
+]
+],
+"faq": [
+[
+"When did Barcelona Wine Bar open in Delray Beach?",
+"January 17, 2026, at Sundy Village."
+],
+[
+"Does Barcelona Wine Bar have half-price wine?",
+"Yes, bottles are half price on Mondays."
+]
+],
+"for": [
+"Wine people on a Monday",
+"Long tables of friends",
+"Late dinner"
+]
+},
+"boheme-bistro": {
+"h": "The easygoing option on the beach side of the bridge",
+"ben": [
+"Once you cross the Intracoastal, Atlantic Avenue changes. Fewer people, shorter blocks, and you can smell the ocean. Boheme Bistro is on that side, and it opens at 8 in the morning.",
+"I think of it as a utility player. Breakfast before the beach, lunch after it, or a drink at the bar at 5. It won't be the fanciest meal of your trip and it isn't trying to be."
+],
+"st": [
+[
+"A happy hour that includes weekends",
+"Every day from 4pm to 6:30pm, at the bar."
+],
+[
+"Close to the sand",
+"A short walk. You can wait for a table with your toes in it."
+]
+],
+"glance": [
+[
+"Open",
+"8am to 10pm, daily"
+],
+[
+"Lunch",
+"11:30am to 4pm"
+],
+[
+"Happy hour",
+"4pm to 6:30pm daily, bar only"
+],
+[
+"Groups",
+"Private room with custom menus"
+]
+],
+"skip": [
+"You want the buzz of the main strip"
+],
+"know": [
+[
+"Parking",
+"Meters near the beach fill first. Consider parking west of the bridge and walking over."
+],
+[
+"The bridge",
+"If it's up, you wait. Leave early if you've got a booking."
+]
+],
+"check": [
+"Shirt and shoes after the beach",
+"Sit at the bar for the deals"
+],
+"pick": "Breakfast through dinner, near the beach",
+"alt": [
+[
+"beach-market-cafe",
+"Quicker and healthier, also beachside"
+],
+[
+"caffe-luna-rosa",
+"Ocean view and Italian"
+]
+],
+"faq": [
+[
+"Does Boheme Bistro serve breakfast?",
+"It opens at 8am every day. Lunch starts at 11:30am."
+],
+[
+"How far is Boheme Bistro from the beach?",
+"It's at 1118 E Atlantic Ave, east of the Intracoastal bridge and a short walk from the sand."
+]
+],
+"for": [
+"Beach days",
+"Low-key meals with parents"
+]
 }
 }
