@@ -2,6 +2,7 @@
 // Usage: node scripts/build.mjs
 import fs from "node:fs";
 import path from "node:path";
+import { enrichArticle, ENRICH_CSS } from "./enrich.mjs";
 
 const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), "..");
 const SRC = path.join(ROOT, "src");
@@ -23,7 +24,7 @@ const JOB_CHECKOUT_LIVE = Boolean(STRIPE_JOB_POST);
 const DISTRICT_AREAS = { "Atlantic Avenue": "atlantic-avenue", "Pineapple Grove": "pineapple-grove" };
 // Cache-busting version for CSS/JS: changes whenever their source changes.
 const ASSET_V = (() => { const h = (str) => { let x = 5381; for (let i = 0; i < str.length; i++) x = ((x * 33) ^ str.charCodeAt(i)) >>> 0; return x.toString(36); };
-  return h(["assets/base.css", "assets/extra.css", "assets/main.js", "assets/config.js"].map(f => fs.readFileSync(path.join(SRC, f), "utf8")).join("")); })();
+  return h(["assets/base.css", "assets/extra.css", "assets/main.js", "assets/config.js"].map(f => fs.readFileSync(path.join(SRC, f), "utf8")).join("") + ENRICH_CSS); })();
 
 const read = (p) => fs.readFileSync(path.join(SRC, p), "utf8");
 const json = (p) => JSON.parse(read(p));
@@ -694,6 +695,7 @@ const CAT_TIPS = {
   pets: ["Call ahead to confirm new patient availability", "Bring your pet's vaccination and medical records to the first visit", "Ask about after-hours and emergency options"],
   realestate: ["Ask which Delray Beach neighborhoods the agent knows best", "Waterfront, condo and luxury properties often need a specialist", "Ask for recent comparable sales before pricing or making an offer"]
 };
+const ENRICH = fs.existsSync(path.join(SRC, "data/enrich.json")) ? json("data/enrich.json") : {};
 const hostOf = (u) => { try { return new URL(u).hostname.replace(/^www\./, ""); } catch { return u; } };
 for (const p of places) {
   const listUrl = p.cat === "restaurants" ? "/restaurants/" : `/directory/?cat=${p.cat}`;
@@ -708,7 +710,8 @@ for (const p of places) {
   const areaText = AREA_TEXT[p.area] || (isNearby ? `a short drive from Delray Beach in ${city}` : "in Delray Beach, Florida");
   const kind = p.cat === "restaurants" ? (p.cuisine ? p.cuisine.toLowerCase() + " " : "") + (/(bar|tavern|saloon|lounge)/i.test(p.type) ? "spot" : "restaurant") : p.type.toLowerCase();
   const tips = (p.tips && p.tips.length ? p.tips : CAT_TIPS[p.cat] || []);
-  const faq = [
+  const E = ENRICH[p.slug];
+  const faq = E && E.faq ? E.faq.map(([q, a]) => ({ q, a })) : [
     { q: `Where is ${p.name} located?`, a: p.serviceArea ? `${p.name} comes to you. It serves ${p.serviceArea}, and has no public walk-in location.` : p.address ? `${p.name} is located at ${p.address}, ${areaText}.` : (["home", "pets", "services"].includes(p.cat) ? `${p.name} serves customers ${isNearby ? "near" : "in and around"} Delray Beach. It does not list a public street address, so call or check its website to confirm it covers your address.` : `${p.name} is ${areaText}. Use the directions button for the exact location.`) },
     ...(p.cat === "restaurants" ? [{ q: `What kind of food does ${p.name} serve?`, a: `${p.name} is a ${p.type.toLowerCase()} spot in ${city}. ${p.desc}` }] : [{ q: `What does ${p.name} offer?`, a: `${p.name} is listed under ${catLabel(p.cat).toLowerCase()} (${p.type.toLowerCase()}). ${p.desc}` }]),
     { q: `What are ${p.name}'s hours?`, a: p.hours ? `${p.name} hours: ${p.hours}. Hours can change on holidays, so ${p.phone ? "call " + p.phone : "check ahead"} to confirm.` : p.website ? `Hours can change seasonally, so check ${hostOf(p.website)} or call ahead before visiting.` : `Hours can change seasonally, so call ahead or check the business's official listing before visiting.` },
@@ -748,7 +751,7 @@ ${p.premium ? `<div class="wrap"><div class="feat-cust"><span class="feat-star" 
 <div class="wrap">${sponsor()}</div>
 <div class="wrap pl-grid">
   <article class="pl-main">
-    ${p.take ? (() => { const out = []; const rows = weekHours(p.hours); if (rows) { const fx = hoursFacts(rows); out.push(fx.closed.length ? `Closed ${dayList(fx.closed)}` : "Open seven days a week"); if (fx.late.length) out.push(`Open late (9:30pm or later) on ${dayList(fx.late)}`); if (fx.early.length) out.push(`Opens early on ${dayList(fx.early)}`); } if (p.priceRange) out.push(`Price range: ${esc(p.priceRange)}`); if (p.area) out.push(`Located ${esc(areaPhrase(p.area))}`); const peers = places.filter(x => x.cat === p.cat && x.slug !== p.slug && (p.cuisine ? x.cuisine === p.cuisine : x.type === p.type)).length; if (peers) out.push(p.cuisine && p.cat === "restaurants" ? `One of ${peers + 1} ${esc(p.cuisine)} spots in our restaurant guide` : `One of ${peers + 1} ${esc(p.type.toLowerCase())} listings in our directory`); return `<section class="pl-section pl-take"><h2>Our take on ${esc(p.name)}</h2><p>${esc(p.take)}</p>${p.bestFor && p.bestFor.length ? `<p class="pl-best"><strong>Best for:</strong> ${p.bestFor.map(b => `<span class="best-chip">${esc(b)}</span>`).join("")}</p>` : ""}${out.length ? `<h3>Key takeaways</h3><ul class="tips">${out.map(t => `<li>${t}</li>`).join("")}</ul>` : ""}<p class="pl-take-note">${p.premium ? "Featured placement is paid; our take is still the Delray List team's own opinion." : "Our take is the Delray List team's independent opinion, based on public information and local knowledge. Businesses don't pay for it."}</p></section>`; })() : ""}
+    ${E ? enrichArticle(p, E, { esc, places, weekHours, toMin, DAY_FULL, siteName: "Delray List", tz: "America/New_York", posts: postsByPlace[p.slug] || [], areaHTML: `<p>${areaUrl(p.area) ? `See everything we list <a href="${areaUrl(p.area)}">${esc(areaPhrase(p.area))}</a>, or browse` : "Browse"} all <a href="${listUrl}">${esc(catLabel(p.cat).toLowerCase())}</a> in the directory.</p>${districtLinks(p)}` }) : `    ${p.take ? (() => { const out = []; const rows = weekHours(p.hours); if (rows) { const fx = hoursFacts(rows); out.push(fx.closed.length ? `Closed ${dayList(fx.closed)}` : "Open seven days a week"); if (fx.late.length) out.push(`Open late (9:30pm or later) on ${dayList(fx.late)}`); if (fx.early.length) out.push(`Opens early on ${dayList(fx.early)}`); } if (p.priceRange) out.push(`Price range: ${esc(p.priceRange)}`); if (p.area) out.push(`Located ${esc(areaPhrase(p.area))}`); const peers = places.filter(x => x.cat === p.cat && x.slug !== p.slug && (p.cuisine ? x.cuisine === p.cuisine : x.type === p.type)).length; if (peers) out.push(p.cuisine && p.cat === "restaurants" ? `One of ${peers + 1} ${esc(p.cuisine)} spots in our restaurant guide` : `One of ${peers + 1} ${esc(p.type.toLowerCase())} listings in our directory`); return `<section class="pl-section pl-take"><h2>Our take on ${esc(p.name)}</h2><p>${esc(p.take)}</p>${p.bestFor && p.bestFor.length ? `<p class="pl-best"><strong>Best for:</strong> ${p.bestFor.map(b => `<span class="best-chip">${esc(b)}</span>`).join("")}</p>` : ""}${out.length ? `<h3>Key takeaways</h3><ul class="tips">${out.map(t => `<li>${t}</li>`).join("")}</ul>` : ""}<p class="pl-take-note">${p.premium ? "Featured placement is paid; our take is still the Delray List team's own opinion." : "Our take is the Delray List team's independent opinion, based on public information. Businesses don't pay for it."}</p></section>`; })() : ""}
     <section class="pl-section"><h2>About ${esc(p.name)}</h2>
       ${p.status ? `<p class="pl-lede" style="border-left:4px solid #F76F52;padding-left:12px"><strong>Status:</strong> ${esc(p.status)}</p>` : ""}
       ${p.about && p.about.length ? p.about.map((t, i) => `<p${i === 0 ? ' class="pl-lede"' : ""}>${esc(t)}</p>`).join("") : `<p class="pl-lede">${esc(p.desc)}</p>`}
@@ -765,7 +768,7 @@ ${p.premium ? `<div class="wrap"><div class="feat-cust"><span class="feat-star" 
     ${tips.length ? `<section class="pl-section"><h2>Good to know</h2><ul class="tips">${tips.map(t => `<li>${esc(t)}</li>`).join("")}</ul></section>` : ""}
     <section class="pl-section"><h2>Frequently asked questions</h2><div class="faq" style="margin-top:0">${faq.map(f => `<details><summary>${esc(f.q)}</summary><p>${esc(f.a)}</p></details>`).join("")}</div></section>
     ${miniList(p.cuisine ? `More ${esc(p.cuisine)} spots in Delray Beach` : `Similar ${esc(catLabel(p.cat).toLowerCase())}`, sameType.concat(more))}
-    ${miniList(`Also ${p.area && !isNearby ? esc(areaPhrase(p.area)) : "nearby"}`, nearby)}
+    ${miniList(`Also ${p.area && !isNearby ? esc(areaPhrase(p.area)) : "nearby"}`, nearby)}`}
     <div class="claim">Own or manage ${esc(p.name)}? <a href="/add-your-business/?claim=${p.slug}">Claim this listing</a> to add photos, hours and your menu or services, or <a href="/add-your-business/?claim=${p.slug}">suggest an edit</a>.</div>
   </article>
   <aside><div class="sticky-rail">
@@ -1408,7 +1411,7 @@ write("404.html", layout({ title: "Page not found | Delray List", description: "
 
 // ---------- Assets, sitemap, robots, feed ----------
 fs.mkdirSync(path.join(OUT, "assets"), { recursive: true });
-fs.writeFileSync(path.join(OUT, "assets/site.css"), read("assets/base.css") + read("assets/extra.css") +"\n.foot-h{font-size:14px;color:#fff;margin:0 0 14px;font-weight:600;font-family:var(--sans)}\n.h4{font-family:var(--serif);font-weight:500;font-size:22px;margin:2px 0 0;line-height:1.2}\n");
+fs.writeFileSync(path.join(OUT, "assets/site.css"), read("assets/base.css") + read("assets/extra.css") + ENRICH_CSS +"\n.foot-h{font-size:14px;color:#fff;margin:0 0 14px;font-weight:600;font-family:var(--sans)}\n.h4{font-family:var(--serif);font-weight:500;font-size:22px;margin:2px 0 0;line-height:1.2}\n");
 for (const f of ["main.js", "config.js"]) fs.copyFileSync(path.join(SRC, "assets", f), path.join(OUT, "assets", f));
 for (const f of fs.readdirSync(path.join(SRC, "static"))) fs.copyFileSync(path.join(SRC, "static", f), path.join(OUT, f.startsWith("asset-") ? "assets/" + f.slice(6) : f));
 
